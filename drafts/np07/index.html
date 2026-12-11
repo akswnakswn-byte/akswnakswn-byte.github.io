@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>복붙 테스트 · 네프콘 7편 — 체위 변경·이동 돕기 및 욕창 예방</title>
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 0 16px 60px;
+    background: #eef1ee;
+    font-family: "Apple SD Gothic Neo", "Malgun Gothic", "맑은 고딕", -apple-system, sans-serif;
+    color: #222; line-height: 1.9;
+  }
+  .toolbar {
+    max-width: 760px; margin: 0 auto; padding: 14px 0 10px;
+    user-select: none; -webkit-user-select: none;
+  }
+  .toolbar .bar {
+    background: #ffffff; border: 1px solid #d5ddd6; border-radius: 10px;
+    padding: 12px 14px; box-shadow: 0 1px 3px rgba(0,0,0,.05);
+  }
+  .toolbar .badge {
+    display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: .02em;
+    color: #2f6b4f; background: #e4f0e8; border-radius: 999px;
+    padding: 3px 9px; margin-bottom: 8px;
+  }
+  .toolbar h1 { font-size: 15px; margin: 0 0 6px; line-height: 1.5; color: #1c1c1c; }
+  .toolbar p { margin: 4px 0; font-size: 12.5px; color: #555; line-height: 1.7; }
+  .toolbar code {
+    background: #f3f5f3; border: 1px solid #e0e5e0; border-radius: 4px;
+    padding: 1px 5px; font-size: 11.5px; color: #33413a;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  .toolbar .row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 10px; }
+  .titlerow { display: flex; gap: 8px; align-items: center; margin-top: 6px; }
+  #postTitle {
+    flex: 1 1 auto; min-width: 0; font-size: 12.5px; color: #33413a;
+    background: #f7f9f7; border: 1px solid #dde4de; border-radius: 7px;
+    padding: 8px 10px; font-family: inherit;
+  }
+  #titleBtn {
+    flex: 0 0 auto; appearance: none; cursor: pointer; font-family: inherit;
+    border: 1px solid #c8d5cb; border-radius: 7px; background: #fff;
+    color: #2f6b4f; font-size: 12.5px; font-weight: 700; padding: 8px 12px;
+  }
+  #titleBtn:hover { background: #f2f7f3; }
+  #copyBtn {
+    appearance: none; border: 0; border-radius: 8px; cursor: pointer;
+    background: #2f6b4f; color: #fff; font-size: 13.5px; font-weight: 700;
+    padding: 10px 16px; font-family: inherit;
+  }
+  #copyBtn:hover { background: #275a43; }
+  #copyBtn.done { background: #1f7a45; }
+  #copyState { font-size: 12.5px; color: #2f6b4f; font-weight: 700; }
+  #copyState.err { color: #b03a2e; }
+  #article-body {
+    max-width: 760px; margin: 6px auto 0; background: #fff;
+    padding: 34px 40px 46px; border: 1px solid #dfe4df; border-radius: 4px;
+    font-size: 16px; line-height: 1.95; color: #222;
+  }
+  #article-body h3 {
+    font-size: 20px; line-height: 1.5; margin: 38px 0 12px; color: #143d2b;
+    letter-spacing: -.01em;
+  }
+  #article-body p { margin: 0 0 14px; }
+  #article-body img { display: block; margin: 0 auto; max-width: 100%; height: auto; }
+  #article-body table { border-collapse: collapse; }
+  .footer {
+    max-width: 760px; margin: 18px auto 0; font-size: 12px; color: #6b756d;
+    user-select: none; -webkit-user-select: none; line-height: 1.8;
+  }
+  .footer strong { color: #46524a; }
+  .footer .tags { font-size: 11.5px; color: #7a847c; word-break: keep-all; }
+  @media (max-width: 640px) {
+    #article-body { padding: 22px 18px 30px; font-size: 15.5px; }
+    #article-body h3 { font-size: 18px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="toolbar">
+  <div class="bar">
+    <span class="badge">비공개 테스트 · noindex</span>
+    <h1>네프콘 7편 — 체위 변경·이동 돕기 및 욕창 예방 복붙 테스트</h1>
+    <p><strong>쓰는 법</strong> — 아래 본문만 <code>Ctrl+A</code> → <code>Ctrl+C</code> 하거나, 옆 버튼을 누른 뒤 네이버 스마트에디터 ONE에 <code>Ctrl+V</code> 하세요. 이 안내와 태그는 선택되지 않습니다.</p>
+    <p><strong>제목 칸</strong> — 제목은 본문에 넣지 않았습니다. 아래 제목을 복사해 제목 칸에 넣으세요.</p>
+    <div class="titlerow">
+      <input id="postTitle" type="text" readonly value="[간호조무사] 간호조무사 완벽 대비 - 2027년 CBT 대비 기출 예상주제 (기초간호학 개요 7 - 체위 변경·이동 돕기 및 욕창 예방)">
+      <button id="titleBtn" type="button">제목 복사</button>
+    </div>
+    <div class="row">
+      <button id="copyBtn" type="button">본문 전체 복사</button>
+      <span id="copyState">이미지 3장 + 표 2개 포함</span>
+    </div>
+  </div>
+</div>
+
+<article id="article-body">
+<p>안녕하세요. 간호공부입니다. 😊 2026년 간호조무사 CBT 기출문제를 분석하여 2027년 CBT 기출을 예상한 자료입니다. 언제나 응원하겠습니다~!</p>
+<p>이번 7편은 기초간호학 개요의 '체위 변경·이동 돕기'와 '욕창 예방'입니다. 두 주제는 따로 외우면 금방 헷갈리지만 사실 한 묶음입니다. 압력이 한 곳에 오래 머물지 않도록 자세를 바꾸는 일이 곧 욕창 예방이고, 그 자세를 바꿀 때 대상자를 안전하게 옮기는 기술이 이동 돕기이기 때문입니다. 실제 시험에서도 체위의 목적과 각도, 이동할 때의 신체역학, 욕창 호발 부위와 단계가 해마다 반복해서 출제됩니다.</p>
+<p style="text-align: center; margin: 18px 0;"><img src="https://akswnakswn-byte.github.io/drafts/np07/main.jpg" alt="대표 이미지" style="max-width: 100%; height: auto; border: 0;"></p>
+<p style="font-size: 13px; color: #767676; text-align: center; margin: 6px 0 18px 0;">▲ 측위로 체위를 변경하는 모습입니다. 어깨와 엉덩이를 함께 굴려 옆으로 눕히고, 등 뒤와 무릎 사이에 베개·쿠션을 받쳐 압력을 나눠 줍니다. 체위 변경은 '돌려 눕히는 일'이 아니라 '압력을 다시 나누는 일'로 기억해 두세요.</p>
+<h3>■ 1. 체위 변경의 목적과 기본 원칙</h3>
+<p>체위(position)는 대상자가 몸을 두는 자세입니다. 체위를 바꾸는 목적은 네 가지로 정리하면 외우기 쉽습니다.</p>
+<p style="margin: 0 0 4px 0;">① 한 부위에 집중된 압력을 분산해 <strong>욕창을 예방</strong>합니다.</p>
+<p style="margin: 0 0 4px 0;">② 상체를 올리거나 머리를 낮춰 <strong>호흡과 순환을 돕습니다</strong>.</p>
+<p style="margin: 0 0 4px 0;">③ 관장·도뇨·검사처럼 <strong>처치와 검사가 쉬운 자세</strong>를 만들어 줍니다.</p>
+<p style="margin: 0 0 4px 0;">④ 근육의 긴장을 풀고 <strong>안위와 휴식</strong>을 제공합니다.</p>
+<p>기본 순서는 '설명 → 안전 → 관찰'입니다. 먼저 대상자에게 무엇을 왜 하는지 말하고, 침상 난간과 바퀴 잠금을 확인한 뒤, 체위를 바꾼 다음에는 피부색·호흡·통증을 다시 봅니다. 팔과 다리는 심장보다 높지 않게 두고, 발목이 축 처지지 않도록 발받침을 대 주며, 손가락·발가락이 부어 있지 않은지 확인합니다. <strong>같은 자세로 2시간을 넘기지 않습니다.</strong></p>
+<p style="margin: 18px 0 6px 0;"><strong>[ 체위를 바꾸고 옮길 때의 신체역학 5원칙 ]</strong></p>
+<p style="margin: 0 0 4px 0;">① 대상자에게 최대한 가까이 선다(멀리 서면 허리 부담이 커집니다).</p>
+<p style="margin: 0 0 4px 0;">② 발은 어깨너비로 벌리고 한 발을 앞에 두어 지지면을 넓힌다.</p>
+<p style="margin: 0 0 4px 0;">③ 무릎을 굽혀 허리 대신 다리 힘으로 든다.</p>
+<p style="margin: 0 0 4px 0;">④ 허리를 비틀지 않고 발끝 방향으로 몸 전체를 돌린다.</p>
+<p style="margin: 0 0 4px 0;">⑤ 잡아당기지 말고 밀거나 미끄러뜨리며, 무거운 대상자는 2인 이상·리프트를 이용한다.</p>
+<h3>■ 2. 자주 출제되는 체위 9가지</h3>
+<p>먼저 표로 한 번에 정리하고, 아래에서 시험에 자주 나오는 것만 짚겠습니다.</p>
+<p style="font-size: 13px; color: #767676; font-weight: bold; margin: 16px 0 2px 0;">표 1. 체위별 자세와 적응증</p>
+<table style="border-collapse: collapse; width: 100%; font-size: 14px; margin: 8px 0 20px 0;">
+
+<thead><tr>
+<th style="border: 1px solid #bbbbbb; background-color: #f1f5f1; padding: 6px 8px; text-align: center; font-weight: bold;">체위</th>
+<th style="border: 1px solid #bbbbbb; background-color: #f1f5f1; padding: 6px 8px; text-align: center; font-weight: bold;">자세(각도)</th>
+<th style="border: 1px solid #bbbbbb; background-color: #f1f5f1; padding: 6px 8px; text-align: center; font-weight: bold;">주요 목적·적응증</th>
+<th style="border: 1px solid #bbbbbb; background-color: #f1f5f1; padding: 6px 8px; text-align: center; font-weight: bold;">주의할 점</th>
+</tr></thead><tbody>
+<tr>
+<td style="border: 1px solid #bbbbbb; padding: 6px 8px; line-height: 1.6; text-align: center;">앙와위(배와위)</td>
+<td style="border: 1px solid #bbbbbb; padding: 6px 8px; line-height: 1.6; text-align: left;">등을 대고 눕는다(0°)</td>
+<td style="border: 1px solid #bbbbbb; padding: 6px 8px; line-height: 1.6; text-align: left;">휴식·수면, 복부·흉부 수술 후, 척추 손상 시</td>
+<td style="border: 1px solid #bbbbbb; padding: 6px 8px; line-height: 1.6; text-align: left;">뒤통수·견갑골·천골·발뒤꿈치 압력 → 2시간마다 변경</td>
+</tr>
+<tr>
+<td style="border: 1px solid #bbbbbb; padding: 6px 8px; line-height: 1.6; text-align: left;">반좌위(Fowler)</td>
+<td style="border: 1px solid #bbbbbb; padding: 6px 8px; line-height: 1.6; text-align: left;">상체 45~60° 올림</td>
+<td style="border: 1px solid #bbbbbb; padding: 6px 8px; line-height: 1.6; text-align: left;">호흡곤란 완화, 복부수술 후, 비강·인후 수술 후 출혈 예방, 식사</td>
+<td style="border: 1px solid #bbbbbb; padding: 6px 8px; line-height: 1.6; text-align: left;">미끄러져 내리지 않게 발받침·쿠션</td>
+</tr>
+<tr>
+<td style="border: 1px solid #bbbbbb; padding: 6px 8px; line-height: 1.6; text-align: center;">좌위(고반좌위)</td>
+<td style="border: 1px solid #bbbbbb; padding: 6px 8px; line-height: 1.6; text-align: center;">상체 60~90°</td>
+<td style="border: 1px solid #bbbbbb; padding: 6px 8px; line-height: 1.6; text-align: left;">심한 호흡곤란·천식 발작, 앉아서 팔을 받치고 숨쉬기</td>
+<td style="border: 1px solid #bbbbbb; padding: 6px 8px; line-height: 1.6; text-align: left;">오래 두면 좌골·천골 압력 증가</td>
+</tr>
+<tr>
+<td style="border: 1px solid #bbbbbb; padding: 6px 8px; line-height: 1.6; text-align: center;">복위</td>
+<td style="border: 1px solid #bbbbbb; padding: 6px 8px; line-height: 1.6; text-align: left;">엎드리고 얼굴은 옆으로</td>
+<td style="border: 1px solid #bbbbbb; padding: 6px 8px; line-height: 1.6; text-align: left;">등·척추 수술 후, 천골·엉덩이 욕창 부위 압력 완화</td>
+<td style="border: 1px solid #bbbbbb; padding: 6px 8px; line-height: 1.6; text-align: left;">이마·가슴·무릎·발등 압력, 호흡 불편 확인</td>
+</tr>
+<tr>
+<td style="border: 1px solid #bbbbbb; padding: 6px 8px; line-height: 1.6; text-align: center;">측위(반측위)</td>
+<td style="border: 1px solid #bbbbbb; padding: 6px 8px; line-height: 1.6; text-align: left;">옆으로 눕고 몸통을 30°</td>
+<td style="border: 1px solid #bbbbbb; padding: 6px 8px; line-height: 1.6; text-align: left;">욕창 예방의 기본 체위, 등·옆구리 수술 후, 관장</td>
+<td style="border: 1px solid #bbbbbb; padding: 6px 8px; line-height: 1.6; text-align: left;">아래쪽 어깨·대전자 압력, 등 뒤에 베개</td>
+</tr>
+<tr>
+<td style="border: 1px solid #bbbbbb; padding: 6px 8px; line-height: 1.6; text-align: center;">심스위(Sims)</td>
+<td style="border: 1px solid #bbbbbb; padding: 6px 8px; line-height: 1.6; text-align: left;">반복위·반측위, 앞가슴과 무릎으로 지지</td>
+<td style="border: 1px solid #bbbbbb; padding: 6px 8px; line-height: 1.6; text-align: left;">관장·좌약 삽입, 항문 검사, 의식 저하 시 구토물 배출</td>
+<td style="border: 1px solid #bbbbbb; padding: 6px 8px; line-height: 1.6; text-align: left;">위쪽 다리를 굽혀 앞으로, 베개로 지지</td>
+</tr>
+<tr>
+<td style="border: 1px solid #bbbbbb; padding: 6px 8px; line-height: 1.6; text-align: center;">트렌델렌부르크</td>
+<td style="border: 1px solid #bbbbbb; padding: 6px 8px; line-height: 1.6; text-align: left;">머리를 15~30° 낮추고 다리를 올림</td>
+<td style="border: 1px solid #bbbbbb; padding: 6px 8px; line-height: 1.6; text-align: left;">쇼크 시 뇌혈류 증가, 하복부·골반 수술 시야 확보</td>
+<td style="border: 1px solid #bbbbbb; padding: 6px 8px; line-height: 1.6; text-align: left;">뇌압상승·호흡곤란·심장질환에는 금기</td>
+</tr>
+<tr>
+<td style="border: 1px solid #bbbbbb; padding: 6px 8px; line-height: 1.6; text-align: center;">배횡와위</td>
+<td style="border: 1px solid #bbbbbb; padding: 6px 8px; line-height: 1.6; text-align: left;">등을 대고 무릎을 굽힘</td>
+<td style="border: 1px solid #bbbbbb; padding: 6px 8px; line-height: 1.6; text-align: left;">여성 도뇨관 삽입, 회음부·부인과 검사</td>
+<td style="border: 1px solid #bbbbbb; padding: 6px 8px; line-height: 1.6; text-align: left;">무릎 받침, 가림으로 사생활 보호</td>
+</tr>
+<tr>
+<td style="border: 1px solid #bbbbbb; padding: 6px 8px; line-height: 1.6; text-align: center;">절석위</td>
+<td style="border: 1px solid #bbbbbb; padding: 6px 8px; line-height: 1.6; text-align: left;">눕혀서 다리를 들어 올림</td>
+<td style="border: 1px solid #bbbbbb; padding: 6px 8px; line-height: 1.6; text-align: left;">분만, 회음부·방광·질 수술, 여성 도뇨</td>
+<td style="border: 1px solid #bbbbbb; padding: 6px 8px; line-height: 1.6; text-align: left;">오래 두지 않기, 다리 지지대 확인</td>
+</tr>
+</tbody></table>
+<p>시험은 '이 대상자에게 어떤 체위인가'로 묻습니다. 호흡곤란·천식은 상체 올림(반좌위·좌위), 쇼크는 머리 낮춤(트렌델렌부르크), 관장·좌약은 심스위, 여성 도뇨는 배횡와위·절석위, 등·척추 수술은 복위, 욕창 예방은 30도 측위로 묶어 두면 답이 빨리 보입니다.</p>
+<p>특히 <strong>심스위</strong>는 '의식이 없는 대상자가 토했을 때 흡인을 막는 자세'로 자주 나옵니다. 반측위에서 위쪽 다리를 가슴 쪽으로 굽히고, 아래쪽 팔은 등 뒤로 빼서 몸이 앞뒤로 흔들리지 않게 합니다.</p>
+<p style="text-align: center; margin: 18px 0;"><img src="https://akswnakswn-byte.github.io/drafts/np07/main.jpg" alt="그림 1. 체위별 적응증 한눈에 보기" style="max-width: 100%; height: auto; border: 0;"></p>
+<p style="font-size: 13px; color: #767676; text-align: center; margin: 6px 0 18px 0;">그림 1. 체위별 적응증 한눈에 보기</p>
+<h3>■ 3. 침상 이동·보행기·휠체어 이동 돕기</h3>
+<p>이동 돕기의 핵심은 '대상자를 들어 옮기는 것이 아니라, 대상자가 스스로 움직이도록 돕는 것'입니다. 보조자가 힘으로 들어 올리면 대상자의 어깨가 잡아당겨지고 보조자의 허리도 다칩니다.</p>
+<p style="margin: 18px 0 6px 0;"><strong>[ 침대에서 휠체어로 옮기는 순서 ]</strong></p>
+<p style="margin: 0 0 4px 0;">① 휠체어와 침대의 바퀴를 모두 잠그고, 침대 높이를 대상자의 허리 높이에 맞춘다.</p>
+<p style="margin: 0 0 4px 0;">② 휠체어를 침대와 45°(또는 나란히) 두고 발판을 접는다.</p>
+<p style="margin: 0 0 4px 0;">③ 대상자를 침대 가장자리로 옮겨 앉히고 1~2분 앉아 어지럼이 없는지 확인한다.</p>
+<p style="margin: 0 0 4px 0;">④ 보조자는 대상자 앞에 서서 무릎으로 대상자의 무릎을 고정하고, 대상자의 팔은 보조자 어깨에 얹는다.</p>
+<p style="margin: 0 0 4px 0;">⑤ 대상자가 앞으로 숙이면 보조자는 다리 힘으로 일으켜 세우며 발끝 방향으로 돌려 앉힌다.</p>
+<p style="margin: 0 0 4px 0;">⑥ 안전벨트와 발판을 확인하고, 대상자 가까이에서 이동한다.</p>
+<p>보행기(워커)는 손잡이가 <strong>대전자(골반뼈 옆) 높이</strong>가 되도록 맞추고, 팔꿈치는 15~30° 굽는 것이 편안합니다. 사용 순서는 ① 보행기를 한 걸음(약 30cm) 앞에 두고 ② 팔을 뻗어 손잡이를 잡고 ③ 보행기에 체중을 실어 한 걸음 옮긴 뒤 ④ 다시 들어 앞으로 미는 것입니다. 보조자는 대상자의 뒤에서 허리 벨트를 잡고 따라갑니다. 넘어질 것 같으면 억지로 붙잡아 세우지 말고 바닥에 앉도록 유도합니다.</p>
+<h3>■ 4. 욕창은 왜, 어디에 생기나</h3>
+<p>욕창(압박궤양)은 뼈가 튀어나온 부위가 오래 눌려 피부와 그 아래 조직이 손상된 상태입니다. 원인은 압력 하나가 아니라 <strong>압력 + 마찰력 + 전단력 + 습기</strong>가 겹쳐 생깁니다. 여기에 영양 부족·노화·감각 저하·실금이 위험을 키웁니다.</p>
+<p>부위는 자세에 따라 달라집니다. 앙와위에서는 뒤통수·견갑골·팔꿈치·천골·발뒤꿈치, 측위에서는 귀·어깨·대전자·무릎 안쪽·복사뼈, 복위에서는 이마·광대·가슴·무릎·발등, 앉은 자세에서는 좌골결절이 압력을 받습니다. 그중에서도 <strong>가장 흔한 부위는 천골(엉치뼈)</strong>입니다.</p>
+<p style="text-align: center; margin: 18px 0;"><img src="https://akswnakswn-byte.github.io/drafts/np07/fig1.png" alt="그림 2. 욕창 호발 부위와 2시간 체위변경" style="max-width: 100%; height: auto; border: 0;"></p>
+<p style="font-size: 13px; color: #767676; text-align: center; margin: 6px 0 18px 0;">그림 2. 욕창 호발 부위와 2시간 체위변경</p>
+<p>단계는 손상이 어디까지 갔는지로 나눕니다. 1단계에서 빨리 잡아내는 것이 가장 중요하고, 시험도 1단계와 2단계의 차이를 즐겨 묻습니다.</p>
+<p style="font-size: 13px; color: #767676; font-weight: bold; margin: 16px 0 2px 0;">표 2. 욕창 단계별 특징과 간호</p>
+<table style="border-collapse: collapse; width: 100%; font-size: 14px; margin: 8px 0 20px 0;">
+
+<thead><tr>
+<th style="border: 1px solid #bbbbbb; background-color: #f1f5f1; padding: 6px 8px; text-align: center; font-weight: bold;">단계</th>
+<th style="border: 1px solid #bbbbbb; background-color: #f1f5f1; padding: 6px 8px; text-align: center; font-weight: bold;">특징</th>
+<th style="border: 1px solid #bbbbbb; background-color: #f1f5f1; padding: 6px 8px; text-align: center; font-weight: bold;">간호</th>
+</tr></thead><tbody>
+<tr>
+<td style="border: 1px solid #bbbbbb; padding: 6px 8px; line-height: 1.6; text-align: center;">1단계</td>
+<td style="border: 1px solid #bbbbbb; padding: 6px 8px; line-height: 1.6; text-align: left;">피부는 벗겨지지 않았는데 국소가 붉고, 눌렀다 떼도 창백해지지 않는다(비창백성 홍반). 피부가 단단하거나 물러지고 열감·통증이 있다</td>
+<td style="border: 1px solid #bbbbbb; padding: 6px 8px; line-height: 1.6; text-align: left;">압력을 없애는 것이 우선. 그 부위가 눌리지 않게 체위 변경, 붉은 부위 마사지 금지</td>
+</tr>
+<tr>
+<td style="border: 1px solid #bbbbbb; padding: 6px 8px; line-height: 1.6; text-align: center;">2단계</td>
+<td style="border: 1px solid #bbbbbb; padding: 6px 8px; line-height: 1.6; text-align: left;">진피까지 손상되어 표재성 궤양이나 물집(수포)이 생긴다. 부분층 피부가 벗겨지고 분홍빛 상처가 보인다</td>
+<td style="border: 1px solid #bbbbbb; padding: 6px 8px; line-height: 1.6; text-align: left;">습기 관리와 보호, 상처 상태 관찰, 감염 여부 확인 후 보고</td>
+</tr>
+<tr>
+<td style="border: 1px solid #bbbbbb; padding: 6px 8px; line-height: 1.6; text-align: center;">3단계</td>
+<td style="border: 1px solid #bbbbbb; padding: 6px 8px; line-height: 1.6; text-align: left;">전층 피부가 손상되어 피하조직까지 궤양이 깊다. 뼈·힘줄·근육은 보이지 않는다</td>
+<td style="border: 1px solid #bbbbbb; padding: 6px 8px; line-height: 1.6; text-align: left;">상처·통증·영양 상태를 사정하고 담당 간호사에게 보고, 처치를 돕는다</td>
+</tr>
+<tr>
+<td style="border: 1px solid #bbbbbb; padding: 6px 8px; line-height: 1.6; text-align: center;">4단계</td>
+<td style="border: 1px solid #bbbbbb; padding: 6px 8px; line-height: 1.6; text-align: left;">전층이 손상되어 뼈·힘줄·근육이 보인다</td>
+<td style="border: 1px solid #bbbbbb; padding: 6px 8px; line-height: 1.6; text-align: left;">즉시 보고하고 수술·전문 치료가 필요함을 알린다</td>
+</tr>
+<tr>
+<td style="border: 1px solid #bbbbbb; padding: 6px 8px; line-height: 1.6; text-align: left;">심부조직손상·분류 불가</td>
+<td style="border: 1px solid #bbbbbb; padding: 6px 8px; line-height: 1.6; text-align: left;">피부는 멀쩡해 보여도 단단하고 색이 변하며, 궤양 깊이를 판단할 수 없다</td>
+<td style="border: 1px solid #bbbbbb; padding: 6px 8px; line-height: 1.6; text-align: left;">손상으로 보고 관찰·보고, 압력 제거</td>
+</tr>
+</tbody></table>
+<h3>■ 5. 욕창 예방 간호, 다섯 가지만 기억하세요</h3>
+<p style="margin: 0 0 4px 0;">① <strong>2시간마다 체위를 바꾼다</strong>(위험이 높으면 더 자주, 압력분산 매트리스를 쓰면 2~4시간 간격).</p>
+<p style="margin: 0 0 4px 0;">② <strong>30도 측위</strong>로 눕혀 뼈 돌출부가 정면으로 눌리지 않게 한다.</p>
+<p style="margin: 0 0 4px 0;">③ 피부를 땀·소변·대변에서 깨끗하고 건조하게 유지한다(실금 관리, 젖은 린넨 즉시 교환).</p>
+<p style="margin: 0 0 4px 0;">④ 린넨의 주름과 이물질을 없애고, 미끄럼판을 써서 마찰·전단력을 줄인다.</p>
+<p style="margin: 0 0 4px 0;">⑤ 단백질·비타민C·수분을 충분히 주고 금연을 권한다.</p>
+<p>반대로 <strong>하지 말아야 할 것</strong>도 시험에 나옵니다. 붉어진 부위를 주무르거나 알코올로 문지르면 조직 손상이 더 깊어지므로 금지하고, 도넛형 방석은 압력을 한곳에 몰아주므로 쓰지 않습니다. 물집을 터뜨리는 것도 금지입니다.</p>
+<h3>■ 6. 숫자로 정리하는 이번 편</h3>
+<p style="margin: 0 0 4px 0;">2시간 — 한 자세를 유지하지 않는 최대 시간, 체위 변경 간격</p>
+<p style="margin: 0 0 4px 0;">30° — 측위로 눕힐 때 몸통을 기울이는 각도</p>
+<p style="margin: 0 0 4px 0;">45~60° — 반좌위(상체 올림) 각도</p>
+<p style="margin: 0 0 4px 0;">60~90° — 좌위·고반좌위 각도</p>
+<p style="margin: 0 0 4px 0;">15~30° — 트렌델렌부르크에서 머리를 낮추는 각도 / 보행기 사용 시 팔꿈치 굽힘 각도</p>
+<p style="margin: 0 0 4px 0;">1~2분 — 침대 가장자리에 앉아 어지럼을 확인하는 시간</p>
+<h3>■ 7. 확인문제 (4문항)</h3>
+<p>실제 CBT처럼 5지선다로 풀어 보세요. 정답과 해설은 아래에 있습니다.</p>
+<p style="margin: 20px 0 6px 0;"><strong>1. 다음 중 반좌위(Fowler's position)의 주된 목적으로 가장 옳은 것은?</strong></p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;① 방광 압력을 높여 배뇨를 돕는다</p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;② 상체를 올려 호흡곤란을 완화한다</p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;③ 머리를 낮춰 뇌로 가는 혈류를 늘린다</p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;④ 엉덩이 압력을 없애 욕창을 치료한다</p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;⑤ 다리를 올려 하지의 정맥 순환을 촉진한다</p>
+<p style="margin: 20px 0 6px 0;"><strong>2. 의식이 저하된 대상자가 구토를 했을 때, 흡인을 막기 위해 취해 주는 체위로 가장 적절한 것은?</strong></p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;① 앙와위</p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;② 복위</p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;③ 심스위</p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;④ 절석위</p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;⑤ 배횡와위</p>
+<p style="margin: 20px 0 6px 0;"><strong>3. 침대에 누운 대상자를 휠체어로 옮길 때 옳은 방법은?</strong></p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;① 휠체어 바퀴를 잠그지 않고 바로 이동한다</p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;② 보조자가 허리를 비틀어 대상자를 들어 올린다</p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;③ 가능한 한 팔을 길게 뻗어 대상자를 잡아당긴다</p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;④ 무릎을 굽혀 다리 힘으로 일으켜 세운다</p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;⑤ 어지럼을 확인하지 않고 바로 일으켜 세운다</p>
+<p style="margin: 20px 0 6px 0;"><strong>4. 욕창 1단계의 특징으로 옳은 것은?</strong></p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;① 뼈와 힘줄이 보이는 깊은 궤양</p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;② 피하조직까지 파인 깊은 분화구</p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;③ 진피까지 손상된 물집과 표재성 궤양</p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;④ 피부 손상 없이 눌러도 창백해지지 않는 국소 홍반</p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;⑤ 전층 피부가 벗겨진 분홍빛 상처</p>
+<p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p>
+<p style="text-align: center; font-weight: bold; margin: 0 0 8px 0;">⬇ 문제를 다 푸신 뒤 아래에서 정답을 확인하세요 ⬇</p>
+<h3>[정답 및 해설]</h3>
+<p><strong>1. ②</strong> — 반좌위는 상체를 45~60° 올리는 자세입니다. 횡격막이 내려가 폐가 넓어지므로 호흡곤란 완화, 복부수술 후 복압 감소, 비강·인후 수술 후 출혈 예방, 식사에 씁니다. 머리를 낮추는 것은 트렌델렌부르크, 다리를 올리는 것은 하지 순환·절석위의 목적입니다.</p>
+<p><strong>2. ③</strong> — 심스위는 반측위에서 앞가슴과 무릎으로 지지하는 자세로, 입이 아래를 향해 구토물이 자연히 흘러나오므로 의식이 저하된 대상자의 흡인 예방에 씁니다. 관장·좌약 삽입, 항문 검사에도 쓰입니다. 앙와위는 오히려 흡인 위험이 커집니다.</p>
+<p><strong>3. ④</strong> — 이동할 때는 무릎을 굽혀 다리 힘을 쓰고, 대상자 가까이에서 허리를 비틀지 않은 채 발끝 방향으로 돌립니다. 바퀴 잠금과 어지럼 확인(1~2분)은 생략할 수 없고, 팔을 뻗어 잡아당기면 보조자 허리와 대상자 어깨에 부담이 갑니다.</p>
+<p><strong>4. ④</strong> — 1단계는 피부가 벗겨지지 않은 채 국소가 붉고, 눌렀다 떼도 창백해지지 않는 비창백성 홍반입니다. ②는 3단계, ③은 2단계, ①·⑤는 4단계에 해당합니다. 1단계는 마사지가 아니라 압력을 없애 주는 것이 간호입니다.</p>
+<h3>■ 마무리하며</h3>
+<p>체위와 욕창은 문제를 하나씩 따로 외우면 시험에서 자주 틀립니다. '자세를 바꾸는 이유는 압력을 나누기 위해서'이고, '옮길 때는 내 허리와 대상자의 몸을 함께 지키는 자세가 필요하다'는 두 문장으로 묶어 두세요. 다음 8편에서는 배뇨·배변 돕기(도뇨·관장·변비)를 정리하겠습니다.</p>
+<p>끝까지 읽어 주셔서 감사합니다. 구독과 응원 부탁드립니다. 😊</p>
+</article>
+
+<div class="footer">
+  <strong>태그 (본문 아님 · 별도 입력)</strong>
+  <div class="tags">#간호조무사 #간호조무사시험 #간호조무사국가고시 #2027년간호조무사 #간호조무사CBT #기초간호학 #기초간호학개요 #체위변경 #체위 #욕창 #욕창예방 #압박궤양 #침상이동 #환자이동 #신체역학 #반좌위 #심스위 #트렌델렌부르크 #간호공부 #간호조무사기출 #간호조무사예상문제</div>
+</div>
+
+<script>
+(function () {
+  var btn = document.getElementById('copyBtn');
+  var state = document.getElementById('copyState');
+  var titleBtn = document.getElementById('titleBtn');
+  var titleInput = document.getElementById('postTitle');
+  var orig = state.textContent;
+  var titleOrig = titleBtn.textContent;
+
+  titleBtn.addEventListener('click', function () {
+    titleInput.focus();
+    titleInput.select();
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+    titleInput.setSelectionRange(0, 0);
+    titleInput.blur();
+    titleBtn.textContent = ok ? '복사됨 ✓' : 'Ctrl+C 로 복사';
+    setTimeout(function () { titleBtn.textContent = titleOrig; }, 2200);
+  });
+
+  btn.addEventListener('click', function () {
+    var el = document.getElementById('article-body');
+    var range = document.createRange();
+    range.selectNodeContents(el);
+    var sel = window.getSelection();
+    sel.removeAllRanges();
+    sel.addRange(range);
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+    sel.removeAllRanges();
+    window.getSelection().removeAllRanges();
+    if (ok) {
+      btn.classList.add('done');
+      btn.textContent = '복사됨 ✓';
+      state.textContent = '스마트에디터에 Ctrl+V 하세요';
+      state.classList.remove('err');
+      setTimeout(function () {
+        btn.classList.remove('done');
+        btn.textContent = '본문 전체 복사';
+        state.textContent = orig;
+      }, 2600);
+    } else {
+      state.textContent = '자동 복사가 막혔습니다. 본문을 Ctrl+C 로 복사하세요';
+      state.classList.add('err');
+    }
+  });
+})();
+</script>
+
+</body>
+</html>
