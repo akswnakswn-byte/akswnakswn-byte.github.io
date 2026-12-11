@@ -360,6 +360,7 @@
     titleInput.select();
     var ok = false;
     try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+    titleInput.setSelectionRange(0, 0);
     titleInput.blur();
     titleBtn.textContent = ok ? '복사됨 ✓' : 'Ctrl+C 로 복사';
     setTimeout(function () { titleBtn.textContent = titleOrig; }, 2200);
