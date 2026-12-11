@@ -35,6 +35,18 @@
     font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
   }
   .toolbar .row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 10px; }
+  .titlerow { display: flex; gap: 8px; align-items: center; margin-top: 6px; }
+  #postTitle {
+    flex: 1 1 auto; min-width: 0; font-size: 12.5px; color: #33413a;
+    background: #f7f9f7; border: 1px solid #dde4de; border-radius: 7px;
+    padding: 8px 10px; font-family: inherit;
+  }
+  #titleBtn {
+    flex: 0 0 auto; appearance: none; cursor: pointer; font-family: inherit;
+    border: 1px solid #c8d5cb; border-radius: 7px; background: #fff;
+    color: #2f6b4f; font-size: 12.5px; font-weight: 700; padding: 8px 12px;
+  }
+  #titleBtn:hover { background: #f2f7f3; }
   #copyBtn {
     appearance: none; border: 0; border-radius: 8px; cursor: pointer;
     background: #2f6b4f; color: #fff; font-size: 13.5px; font-weight: 700;
@@ -75,7 +87,11 @@
     <span class="badge">비공개 테스트 · noindex</span>
     <h1>네프콘 13편 — 실전 문제풀이 특집 1탄 (15문항) 복붙 테스트</h1>
     <p><strong>쓰는 법</strong> — 아래 본문만 <code>Ctrl+A</code> → <code>Ctrl+C</code> 하거나, 옆 버튼을 누른 뒤 네이버 스마트에디터 ONE에 <code>Ctrl+V</code> 하세요. 이 안내와 태그는 선택되지 않습니다.</p>
-    <p><strong>제목 칸</strong> — 제목은 본문에 넣지 않았습니다. 위 제목을 그대로 복사해 제목 칸에 넣으세요.</p>
+    <p><strong>제목 칸</strong> — 제목은 본문에 넣지 않았습니다. 아래 제목을 복사해 제목 칸에 넣으세요.</p>
+    <div class="titlerow">
+      <input id="postTitle" type="text" readonly value="[간호조무사] 간호조무사 완벽 대비 - 2027년 CBT 대비 실전 문제풀이 특집 1탄 (공중보건·모성·노인·아동·의료법규 15제)">
+      <button id="titleBtn" type="button">제목 복사</button>
+    </div>
     <div class="row">
       <button id="copyBtn" type="button">본문 전체 복사</button>
       <span id="copyState">이미지 3장 + 표 1개 포함</span>
@@ -334,7 +350,20 @@
 (function () {
   var btn = document.getElementById('copyBtn');
   var state = document.getElementById('copyState');
+  var titleBtn = document.getElementById('titleBtn');
+  var titleInput = document.getElementById('postTitle');
   var orig = state.textContent;
+  var titleOrig = titleBtn.textContent;
+
+  titleBtn.addEventListener('click', function () {
+    titleInput.focus();
+    titleInput.select();
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+    titleInput.blur();
+    titleBtn.textContent = ok ? '복사됨 ✓' : 'Ctrl+C 로 복사';
+    setTimeout(function () { titleBtn.textContent = titleOrig; }, 2200);
+  });
 
   btn.addEventListener('click', function () {
     var el = document.getElementById('article-body');
