@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>살림픽 | 오늘의집 · 카카오 선물하기 추천템 모음</title>
+<meta name="description" content="매일 쓰는 살림템만 골라 모았습니다. 오늘의집 살림 추천템 3종과 카카오톡 선물하기 추천 3종, 그리고 생활·트렌드 매거진 링크를 한 페이지에서 확인하세요.">
+<meta name="theme-color" content="#f7f5f1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0e0e10" media="(prefers-color-scheme: dark)">
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://akswnakswn-byte.github.io/picks/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="살림픽">
+<meta property="og:title" content="살림픽 | 오늘의집 · 카카오 선물하기 추천템 모음">
+<meta property="og:description" content="매일 쓰는 살림템만 골라 모았습니다. 오늘의집 3종 · 카카오 선물하기 3종 · 생활 매거진.">
+<meta property="og:url" content="https://akswnakswn-byte.github.io/picks/">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+  :root{
+    --bg:#f7f5f1;
+    --bg-soft:#efebe4;
+    --card:#ffffff;
+    --ink:#17140f;
+    --ink-soft:#4b453c;
+    --muted:#8d8578;
+    --line:#e6e1d8;
+    --accent:#17604a;
+    --accent-soft:#e6f0eb;
+    --shadow:0 1px 2px rgba(23,20,15,.04), 0 8px 24px -16px rgba(23,20,15,.25);
+    --radius:20px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0e0e10;
+      --bg-soft:#151518;
+      --card:#18181b;
+      --ink:#f4f1ec;
+      --ink-soft:#c6c0b6;
+      --muted:#8f897f;
+      --line:#2a2a2e;
+      --accent:#7ad9b0;
+      --accent-soft:#16241f;
+      --shadow:0 1px 2px rgba(0,0,0,.5), 0 12px 28px -18px rgba(0,0,0,.9);
+    }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",system-ui,sans-serif;
+    font-size:16px;
+    line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+    letter-spacing:-0.01em;
+  }
+  a{color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}
+  .wrap{
+    max-width:520px;
+    margin:0 auto;
+    padding:calc(30px + env(safe-area-inset-top)) 20px calc(40px + env(safe-area-inset-bottom));
+  }
+
+  /* ── hero ── */
+  .hero{padding:6px 2px 22px}
+  .handle{
+    margin:0 0 14px;
+    font-size:12px;
+    font-weight:600;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    color:var(--accent);
+  }
+  .hero h1{
+    margin:0;
+    font-size:30px;
+    line-height:1.28;
+    font-weight:800;
+    letter-spacing:-0.035em;
+  }
+  .hero .sub{
+    margin:12px 0 0;
+    font-size:14px;
+    color:var(--muted);
+    font-weight:500;
+  }
+
+  /* ── disclosure ── */
+  .disclosure{
+    margin:0 0 30px;
+    padding:14px 16px;
+    background:var(--bg-soft);
+    border:1px solid var(--line);
+    border-radius:14px;
+    font-size:12.5px;
+    line-height:1.65;
+    color:var(--ink-soft);
+    word-break:keep-all;
+  }
+  .disclosure strong{color:var(--ink);font-weight:700}
+
+  /* ── section ── */
+  section{margin:0 0 34px}
+  .sec-head{display:flex;align-items:baseline;gap:10px;margin:0 2px 12px}
+  .kicker{
+    font-size:11px;
+    font-weight:700;
+    letter-spacing:.16em;
+    color:var(--muted);
+    white-space:nowrap;
+  }
+  .sec-head h2{
+    margin:0;
+    font-size:17px;
+    font-weight:700;
+    letter-spacing:-0.02em;
+  }
+  .sec-note{
+    margin:0 2px 12px;
+    font-size:12.5px;
+    color:var(--muted);
+    word-break:keep-all;
+  }
+
+  /* ── cards ── */
+  .card{
+    position:relative;
+    display:flex;
+    align-items:center;
+    gap:14px;
+    padding:16px 16px 16px 18px;
+    margin-bottom:10px;
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    box-shadow:var(--shadow);
+    transition:transform .16s ease, border-color .16s ease, box-shadow .16s ease;
+  }
+  .card:active{transform:scale(.985)}
+  .card-body{min-width:0;flex:1}
+  .cat{
+    margin:0 0 6px;
+    font-size:11px;
+    font-weight:700;
+    letter-spacing:.1em;
+    color:var(--accent);
+  }
+  .card h3{
+    margin:0;
+    font-size:15.5px;
+    font-weight:600;
+    line-height:1.4;
+    letter-spacing:-0.02em;
+    word-break:keep-all;
+  }
+  .meta{
+    display:flex;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:8px;
+    margin:9px 0 0;
+    font-size:13px;
+    color:var(--muted);
+  }
+  .meta strong{
+    font-size:15px;
+    font-weight:800;
+    color:var(--ink);
+    letter-spacing:-0.02em;
+  }
+  .ship{
+    padding:2px 8px;
+    border-radius:999px;
+    background:var(--accent-soft);
+    color:var(--accent);
+    font-size:11.5px;
+    font-weight:700;
+    letter-spacing:-0.01em;
+  }
+  .ship.paid{background:var(--bg-soft);color:var(--muted)}
+  .chev{
+    flex:none;
+    width:30px;height:30px;
+    display:grid;place-items:center;
+    border-radius:50%;
+    background:var(--bg-soft);
+    color:var(--ink-soft);
+  }
+  .chev svg{width:13px;height:13px;display:block}
+
+  /* featured magazine card */
+  .card.feature{
+    padding:18px;
+    background:linear-gradient(150deg,var(--accent) 0%,#0d3f31 100%);
+    border-color:transparent;
+    color:#fff;
+    box-shadow:0 14px 30px -18px rgba(13,63,49,.7);
+  }
+  .card.feature .cat{color:#b8e6d2}
+  .card.feature h3{font-size:17px;font-weight:700;color:#fff}
+  .card.feature .desc{
+    margin:8px 0 0;
+    font-size:13px;
+    line-height:1.6;
+    color:rgba(255,255,255,.72);
+    word-break:keep-all;
+  }
+  .card.feature .chev{background:rgba(255,255,255,.14);color:#fff}
+
+  /* ── footer ── */
+  footer{
+    margin-top:38px;
+    padding-top:20px;
+    border-top:1px solid var(--line);
+    font-size:11.5px;
+    line-height:1.75;
+    color:var(--muted);
+    word-break:keep-all;
+  }
+  footer p{margin:0 0 6px}
+  footer .brand{font-weight:700;color:var(--ink-soft);letter-spacing:.02em}
+
+  @media (max-width:360px){
+    .hero h1{font-size:26px}
+    .card h3{font-size:15px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    .card{transition:none}
+  }
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <header class="hero">
+    <p class="handle">@salrim.pick.kr</p>
+    <h1>매일 쓰는 살림템,<br>고른 것만 모았습니다</h1>
+    <p class="sub">오늘의집 · 카카오톡 선물하기 큐레이터 픽</p>
+  </header>
+
+  <p class="disclosure">
+    이 페이지에는 <strong>오늘의집·카카오톡 선물하기 큐레이터 제휴 링크</strong>가 포함되어 있으며, 구매 시 일정액의 수수료를 제공받을 수 있습니다.
+    상품 가격과 배송비는 판매처 기준이며, 판매처 사정에 따라 달라질 수 있습니다.
+  </p>
+
+  <section aria-labelledby="sec-living">
+    <div class="sec-head">
+      <span class="kicker">01 · LIVING</span>
+      <h2 id="sec-living">오늘의집 살림 추천템</h2>
+    </div>
+
+    <a class="card" href="https://ozip.me/t2uDwn1?af" target="_blank" rel="noopener noreferrer">
+      <div class="card-body">
+        <p class="cat">주방</p>
+        <h3>살림의기술 싱크대 밀착 스텐도마</h3>
+        <p class="meta"><strong>21,900원</strong><span class="ship">무료배송</span></p>
+      </div>
+      <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M9 7h8v8"/></svg></span>
+    </a>
+
+    <a class="card" href="https://ozip.me/zHPmXOb?af" target="_blank" rel="noopener noreferrer">
+      <div class="card-body">
+        <p class="cat">수납</p>
+        <h3>진심감성 논슬립 옷걸이 50개</h3>
+        <p class="meta"><strong>29,900원</strong><span class="ship">무료배송</span></p>
+      </div>
+      <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M9 7h8v8"/></svg></span>
+    </a>
+
+    <a class="card" href="https://ozip.me/bpKbK9E?af" target="_blank" rel="noopener noreferrer">
+      <div class="card-body">
+        <p class="cat">침구</p>
+        <h3>아름드리홈 60수 순면 차렵이불세트</h3>
+        <p class="meta"><strong>59,900원</strong><span class="ship paid">배송비 3,500원</span></p>
+      </div>
+      <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M9 7h8v8"/></svg></span>
+    </a>
+  </section>
+
+  <section aria-labelledby="sec-gift">
+    <div class="sec-head">
+      <span class="kicker">02 · GIFT</span>
+      <h2 id="sec-gift">카카오톡 선물하기 추천</h2>
+    </div>
+    <p class="sec-note">카카오톡 선물하기에서 바로 결제·선물할 수 있는 상품입니다.</p>
+
+    <a class="card" href="https://gift-link.kakao.com/c/p2iAq2u6" target="_blank" rel="noopener noreferrer">
+      <div class="card-body">
+        <p class="cat">과일</p>
+        <h3>온브릭스 산청 금실 딸기 750g</h3>
+        <p class="meta"><strong>33,000원</strong><span class="ship">무료배송</span></p>
+      </div>
+      <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M9 7h8v8"/></svg></span>
+    </a>
+
+    <a class="card" href="https://gift-link.kakao.com/c/F49u5Zu8" target="_blank" rel="noopener noreferrer">
+      <div class="card-body">
+        <p class="cat">뷰티</p>
+        <h3>로이체 2026 산리오 헬로키티 빗고데기</h3>
+        <p class="meta"><strong>37,900원</strong><span class="ship">무료배송</span></p>
+      </div>
+      <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M9 7h8v8"/></svg></span>
+    </a>
+
+    <a class="card" href="https://gift-link.kakao.com/c/xkgWinkv" target="_blank" rel="noopener noreferrer">
+      <div class="card-body">
+        <p class="cat">음료</p>
+        <h3>에너지 드링크 빨간포션 6개입</h3>
+        <p class="meta"><strong>21,900원</strong><span class="ship">무료배송</span></p>
+      </div>
+      <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M9 7h8v8"/></svg></span>
+    </a>
+  </section>
+
+  <section aria-labelledby="sec-mag">
+    <div class="sec-head">
+      <span class="kicker">03 · MAGAZINE</span>
+      <h2 id="sec-mag">정보 매거진</h2>
+    </div>
+
+    <a class="card feature" href="https://todaypicklog.tistory.com" target="_blank" rel="noopener noreferrer">
+      <div class="card-body">
+        <p class="cat">생활 · 트렌드</p>
+        <h3>투데이픽 생활·트렌드 매거진</h3>
+        <p class="desc">살림·건강·돈 되는 정보까지, 매일 새로 올라오는 생활 매거진입니다.</p>
+      </div>
+      <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M9 7h8v8"/></svg></span>
+    </a>
+  </section>
+
+  <footer>
+    <p class="brand">@salrim.pick.kr</p>
+    <p>표시된 가격·배송비는 확인 시점의 판매처 정보이며, 재고와 가격은 판매처 사정에 따라 변경될 수 있습니다.</p>
+    <p>© 2026 salrim pick. All rights reserved.</p>
+  </footer>
+
+</main>
+</body>
+</html>
