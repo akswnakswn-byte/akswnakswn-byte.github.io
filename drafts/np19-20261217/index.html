@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>복붙 테스트 · 네프콘 19편 실전 문제풀이 특집 2탄(성인·보건·공중보건 15제)</title>
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 0 16px 60px;
+    background: #eef1ee;
+    font-family: "Apple SD Gothic Neo", "Malgun Gothic", "맑은 고딕", -apple-system, sans-serif;
+    color: #222; line-height: 1.9;
+  }
+  .toolbar { max-width: 760px; margin: 0 auto; padding: 14px 0 10px; user-select: none; -webkit-user-select: none; }
+  .toolbar .bar { background: #ffffff; border: 1px solid #d5ddd6; border-radius: 10px; padding: 12px 14px; box-shadow: 0 1px 3px rgba(0,0,0,.05); }
+  .toolbar .badge { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: .02em; color: #2f6b4f; background: #e4f0e8; border-radius: 999px; padding: 3px 9px; margin-bottom: 8px; }
+  .toolbar h1 { font-size: 15px; margin: 0 0 6px; line-height: 1.5; color: #1c1c1c; }
+  .toolbar p { margin: 4px 0; font-size: 12.5px; color: #555; line-height: 1.7; }
+  .toolbar code { background: #f3f5f3; border: 1px solid #e0e5e0; border-radius: 4px; padding: 1px 5px; font-size: 11.5px; color: #33413a; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+  .toolbar .row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 10px; }
+  .titlerow { display: flex; gap: 8px; align-items: center; margin-top: 6px; }
+  #postTitle { flex: 1 1 auto; min-width: 0; font-size: 12.5px; color: #33413a; background: #f7f9f7; border: 1px solid #dde4de; border-radius: 7px; padding: 8px 10px; font-family: inherit; }
+  #titleBtn { flex: 0 0 auto; appearance: none; cursor: pointer; font-family: inherit; border: 1px solid #c8d5cb; border-radius: 7px; background: #fff; color: #2f6b4f; font-size: 12.5px; font-weight: 700; padding: 8px 12px; }
+  #titleBtn:hover { background: #f2f7f3; }
+  #copyBtn { appearance: none; border: 0; border-radius: 8px; cursor: pointer; background: #2f6b4f; color: #fff; font-size: 13.5px; font-weight: 700; padding: 10px 16px; font-family: inherit; }
+  #copyBtn:hover { background: #275a43; }
+  #copyBtn.done { background: #1f7a45; }
+  #copyState { font-size: 12.5px; color: #2f6b4f; font-weight: 700; }
+  #copyState.err { color: #b03a2e; }
+  #article-body { max-width: 760px; margin: 6px auto 0; background: #fff; padding: 34px 40px 46px; border: 1px solid #dfe4df; border-radius: 4px; font-size: 16px; line-height: 1.95; color: #222; }
+  #article-body h3 { font-size: 20px; line-height: 1.5; margin: 38px 0 12px; color: #143d2b; letter-spacing: -.01em; }
+  #article-body h4 { font-size: 16.5px; line-height: 1.5; margin: 26px 0 6px; color: #8e3b34; letter-spacing: -.01em; }
+  #article-body p { margin: 0 0 14px; }
+  #article-body img { display: block; margin: 0 auto; max-width: 100%; height: auto; }
+  #article-body blockquote { margin: 16px 0; padding: 12px 16px; border-left: 4px solid #2f8f6b; background: #f2faf5; }
+  #article-body mark { background: #fff2b3; }
+  #article-body hr { border: 0; border-top: 1px solid #e3e8e3; margin: 30px 0; }
+  .ak { background: #f2faf5; border: 1px solid #d8ebe0; border-radius: 6px; padding: 9px 13px; font-size: 15px; font-weight: 700; color: #1f5c46; margin: 0 0 10px; }
+  .footer { max-width: 760px; margin: 18px auto 0; font-size: 12px; color: #6b756d; user-select: none; -webkit-user-select: none; line-height: 1.8; }
+  .footer strong { color: #46524a; }
+  .footer .tags { font-size: 11.5px; color: #7a847c; word-break: keep-all; }
+  @media (max-width: 640px) {
+    #article-body { padding: 22px 18px 30px; font-size: 15.5px; }
+    #article-body h3 { font-size: 18px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="toolbar">
+  <div class="bar">
+    <span class="badge">비공개 테스트 · noindex</span>
+    <h1>네프콘 19편 — 실전 문제풀이 특집 2탄(14~18편 총복습 15문항) 복붙 테스트</h1>
+    <p><strong>쓰는 법</strong> — 아래 본문만 <code>Ctrl+A</code> → <code>Ctrl+C</code> 하거나, 옆 버튼을 누른 뒤 네이버 스마트에디터 ONE에 <code>Ctrl+V</code> 하세요. 이 안내와 태그는 선택되지 않습니다.</p>
+    <p><strong>제목 칸</strong> — 제목은 본문에 넣지 않았습니다. 아래 제목을 복사해 제목 칸에 넣으세요.</p>
+    <div class="titlerow">
+      <input id="postTitle" type="text" readonly value="[간호조무사] 간호조무사 완벽 대비 - 2027년 CBT 대비 실전 문제풀이 특집 2탄 (성인·보건·공중보건 15제)">
+      <button id="titleBtn" type="button">제목 복사</button>
+    </div>
+    <div class="row">
+      <button id="copyBtn" type="button">본문 전체 복사</button>
+      <span id="copyState">이미지 5장 + 인용구 5개 포함</span>
+    </div>
+  </div>
+</div>
+
+<article id="article-body">
+<p style="text-align: center; margin: 18px 0;"><img src="https://akswnakswn-byte.github.io/drafts/np19-20261217/thumb.jpg" alt="실전 문제풀이 특집 2탄 — 14편 심혈관계, 15편 심정지·응급, 16편 보건간호학, 17편 호흡기계, 18편 공중보건학을 15문항으로 다시 만납니다. (사진:" style="max-width: 100%; height: auto; border: 0;"></p>
+<p style="font-size: 13px; color: #767676; text-align: center; margin: 6px 0 18px 0;">실전 문제풀이 특집 2탄 — 14편 심혈관계, 15편 심정지·응급, 16편 보건간호학, 17편 호흡기계, 18편 공중보건학을 15문항으로 다시 만납니다. (사진: Wikimedia Commons, Public domain)</p>
+<p>안녕하세요. 간호공부입니다. 😊 2026년 간호조무사 CBT 기출문제를 분석하여 2027년 CBT 기출을 예상한 자료입니다. 언제나 응원하겠습니다~!</p>
+<p>13편 <strong>실전 문제풀이 특집 1탄</strong> 이후, 14편 <strong>성인간호학 심혈관계</strong>, 15편 <strong>부정맥·심정지 응급 대응</strong>, 16편 <strong>보건간호학</strong>, 17편 <strong>성인간호학 호흡기계</strong>, 18편 <strong>공중보건학</strong>까지 이론 다섯 편을 연달아 달렸습니다. 이론은 읽을 때 가장 편안하고, 시험지에서는 가장 낯설게 느껴지는 글입니다. 읽을 때는 "아, 그렇구나"였던 것이 문제 앞에서 "어, 뭐였더라"로 바뀌는 그 지점을 메우는 방법은 하나뿐입니다. <strong>배운 것을 문제 형태로 다시 꺼내 보는 것.</strong></p>
+<p>그래서 이번 19편은 <strong>실전 문제풀이 특집 2탄</strong>입니다. 실제 CBT와 같은 <strong>5지선다 15문항</strong>이고, 14~18편에서 다룬 다섯 영역을 <strong>3문항씩 고르게</strong> 담았습니다. 성인 심혈관계 3문항, 성인 응급·CPR 3문항, 보건간호학 3문항, 성인 호흡기계 3문항, 공중보건학 3문항입니다.</p>
+<p>이 글의 절반은 <strong>정답과 해설</strong>입니다. 정답 번호만 맞히고 넘어가면 같은 문제가 조금만 바뀌어 나왔을 때 다시 틀립니다. 그래서 <strong>보기 ①~⑤ 하나하나가 왜 맞고 왜 틀렸는지</strong>를 전부 적었습니다. 맞힌 문항이라도 해설을 한 번 훑어보시면, 숫자 하나를 바꿔 놓은 함정 선지에 흔들리지 않게 됩니다.</p>
+<p style="margin: 0 0 4px 0;">• <strong>채점 기준</strong> — 1문항 1점, 15점 만점입니다. <strong>9문항(60%) 이상</strong> 맞히면 실제 시험의 합격 기준(매 과목 40% 이상 · 전 과목 총점 60% 이상)에 해당하는 실력입니다. 8문항 이하라면 어느 영역에서 틀렸는지부터 확인해 그 편으로 돌아가 복습하세요.</p>
+<p style="margin: 0 0 4px 0;">• <strong>푸는 방법</strong> — 답이 바로 눈에 들어오지 않도록 정답은 이 글 아래쪽에 모아 두었습니다. 종이나 메모장에 <strong>1~15번 답만</strong> 적어 두고, 다 풀고 나서 한 번에 채점해 보세요. 한 문항 1분, 전체 15분이면 충분합니다.</p>
+<blockquote><p style="margin:0;">문제를 푸는 동안 답이 확신이 안 서도 <strong>일단 하나를 고르고 넘어가세요.</strong> 시험장에서도 그래야 합니다. 표시해 두었다가 해설에서 확인하면 되고, 그 표시가 바로 오늘의 복습 목록이 됩니다.</p></blockquote>
+<h3>■ 0. 시작 전 5분 — 다섯 영역 핵심 출제 포인트</h3>
+<p style="text-align: center; margin: 18px 0;"><img src="https://akswnakswn-byte.github.io/drafts/np19-20261217/fig1.png" alt="[그림 1] 14~18편 다섯 영역의 핵심 출제 포인트 요약 카드. 영역별로 시험에 반복해서 나오는 '숫자와 짝'만 뽑았습니다." style="max-width: 100%; height: auto; border: 0;"></p>
+<p style="font-size: 13px; color: #767676; text-align: center; margin: 6px 0 18px 0;">[그림 1] 14~18편 다섯 영역의 핵심 출제 포인트 요약 카드. 영역별로 시험에 반복해서 나오는 '숫자와 짝'만 뽑았습니다.</p>
+<p>문제를 풀기 전에 다섯 영역의 뼈대만 먼저 세워 두겠습니다. 위 카드의 숫자와 짝만 머리에 넣고 시작하면, 문제를 읽다가 "이건 그 카드에 있던 것" 하고 길이 보입니다. 시험장 마지막 5분에 볼 것도 결국 이 정도입니다.</p>
+<p style="margin: 0 0 4px 0;">• <strong>성인 심혈관계</strong> — 진료실 혈압 <strong>140/90</strong>이 고혈압의 출발선, 니트로글리세린은 <strong>5분 간격 최대 3정</strong>, 심부전은 <strong>3일 1.5kg</strong> 체중 증가가 신호입니다.</p>
+<p style="margin: 0 0 4px 0;">• <strong>성인 응급·CPR</strong> — 가슴압박 <strong>깊이 5cm · 분당 100~120회 · 30:2 · 중단 10초 이내</strong>, AED 패드는 <strong>오른쪽 빗장뼈 아래 + 왼쪽 겨드랑이선</strong>입니다.</p>
+<p style="margin: 0 0 4px 0;">• <strong>보건간호학</strong> — 일반건강검진은 <strong>20세 이상 2년에 1회</strong>, 결핵은 <strong>제2급·24시간 신고·6개월 치료</strong>입니다.</p>
+<p style="margin: 0 0 4px 0;">• <strong>성인 호흡기계</strong> — COPD 산소는 <strong>1~2L 저농도·SpO₂ 88~92%</strong>, 객혈은 <strong>환측을 아래로</strong> 눕히고 절대안정입니다.</p>
+<p style="margin: 0 0 4px 0;">• <strong>공중보건학</strong> — 초미세먼지 <strong>24시간 35㎍/㎥</strong>, 식중독균 <strong>4~60℃ 증식</strong>, 보존식 <strong>-18℃ 144시간</strong>입니다.</p>
+<blockquote><p style="margin:0;">다섯 영역을 한 문장씩 줄이면 이렇습니다. <strong>"심혈관은 숫자, 응급은 순서, 보건은 대상과 주기, 호흡기는 농도와 체위, 공중보건은 기준값."</strong> 아래 15문항은 전부 이 다섯 문장 안에서 나옵니다.</p></blockquote>
+<hr>
+<h3>■ 1. 성인간호학 ① 심혈관계 (14편) — Q1~Q3</h3>
+<p>14편에서 다룬 고혈압·협심증·심근경색·심부전 중에서, <strong>시험에 가장 자주 나오는 세 가지</strong>를 골랐습니다. 혈압의 단계 구분, 니트로글리세린 복용 지도, 심부전 환자의 자가관리입니다. 세 문제 모두 <strong>숫자 하나를 바꿔 놓는 방식</strong>으로 함정을 만들었으니, 숫자를 눈으로 확인하며 푸세요.</p>
+<blockquote><p style="margin:0;">심혈관계 문제는 <strong>선지의 숫자만 바꿔도 답이 달라집니다.</strong> 140/90과 160/100, 3정과 5정, 1.5kg과 2kg — 보기를 읽을 때 숫자에 동그라미를 치는 습관이 이 영역의 절반입니다.</p></blockquote>
+<p style="margin: 20px 0 6px 0;"><strong>Q1. 진료실에서 잰 혈압이 다음과 같을 때, 대한고혈압학회 기준으로 '고혈압 전단계'에 해당하는 것은?</strong></p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;① 112/70mmHg</p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;② 118/76mmHg</p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;③ 136/86mmHg</p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;④ 148/92mmHg</p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;⑤ 168/104mmHg</p>
+<p style="margin: 20px 0 6px 0;"><strong>Q2. 협심증으로 니트로글리세린 설하정을 처방받은 환자에게 간호조무사가 알려 줄 내용으로 옳지 않은 것은?</strong></p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;① 가슴 통증이 생기면 앉거나 누워서 혀 밑에 넣는다.</p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;② 통증이 가시지 않으면 5분 간격으로 최대 5정까지 복용한다.</p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;③ 개봉한 약은 6개월이 지나면 효과가 떨어지므로 새로 받는다.</p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;④ 갈색병에 담아 직사광선을 피해 보관하고, 냉장고에는 넣지 않는다.</p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;⑤ 15분이 지나도 통증이 계속되면 즉시 119에 신고한다.</p>
+<p style="margin: 20px 0 6px 0;"><strong>Q3. 심부전으로 입원했다가 퇴원하는 환자의 자가관리 교육으로 가장 적절한 것은?</strong></p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;① 체중은 몸이 붓는 날에만 재도록 한다.</p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;② 갈증이 나면 물을 충분히 마셔 혈액순환을 돕는다.</p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;③ 다리가 붓는 것은 나이가 들어서 생기는 일이므로 무시한다.</p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;④ 매일 같은 시간에 체중을 재고, 3일 동안 1.5kg 이상 늘면 병원에 알린다.</p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;⑤ 증상이 좋아지면 처방받은 약은 임의로 끊는다.</p>
+<hr>
+<h3>■ 2. 성인간호학 ② 심정지·응급 대응 (15편) — Q4~Q6</h3>
+<p>15편의 CPR·AED·기도폐쇄 단원입니다. 이 영역은 <strong>아는 것보다 순서가 중요합니다.</strong> "무엇을 먼저 하는가"를 묻는 문제가 대부분이고, 보기는 늘 그럴듯한 응급처치를 나열합니다. 순서와 금지 항목, 두 가지만 잡으면 됩니다.</p>
+<p style="text-align: center; margin: 18px 0;"><img src="https://akswnakswn-byte.github.io/drafts/np19-20261217/cpr.jpg" alt="[사진 1] 훈련용 마네킹으로 가슴압박을 연습하는 모습입니다. 성인 가슴압박은 깊이 약 5cm, 분당 100~120회, 중단 10초 이내가 기준입니다. (사진: " style="max-width: 100%; height: auto; border: 0;"></p>
+<p style="font-size: 13px; color: #767676; text-align: center; margin: 6px 0 18px 0;">[사진 1] 훈련용 마네킹으로 가슴압박을 연습하는 모습입니다. 성인 가슴압박은 깊이 약 5cm, 분당 100~120회, 중단 10초 이내가 기준입니다. (사진: U.S. Army / Wikimedia Commons, Public domain)</p>
+<p style="margin: 20px 0 6px 0;"><strong>Q4. 길을 걷다가 갑자기 쓰러진 성인을 발견했다. 간호조무사인 내가 가장 먼저 할 일은?</strong></p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;① 주변의 안전을 확인한 뒤 어깨를 두드리고 큰 소리로 불러 반응을 확인한다.</p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;② 곧바로 가슴압박 30회를 시작한다.</p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;③ 인공호흡 2회를 먼저 시행한다.</p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;④ 경동맥 맥박을 1분 동안 세어 확인한다.</p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;⑤ 환자를 일으켜 앉히고 물을 마시게 한다.</p>
+<p style="margin: 20px 0 6px 0;"><strong>Q5. 성인 심폐소생술의 가슴압박 방법으로 옳은 것은?</strong></p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;① 분당 60~80회 속도로 천천히 압박한다.</p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;② 깊이 2~3cm로 얕게 압박한다.</p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;③ 분당 100~120회 속도로 약 5cm 깊이까지 압박하고, 중단은 10초를 넘기지 않는다.</p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;④ 압박과 인공호흡의 비율은 15:2로 한다.</p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;⑤ 압박 위치는 배꼽에서 한 손 너비 위쪽이다.</p>
+<p style="margin: 20px 0 6px 0;"><strong>Q6. 음식을 먹다가 갑자기 말을 하지 못하고 목을 움켜쥐는 성인 환자(의식 있음, 완전 기도폐쇄)에 대한 대응으로 가장 적절한 것은?</strong></p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;① 등을 두드리면서 물을 마시게 한다.</p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;② 손가락을 입에 넣어 이물질을 밀어낸다.</p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;③ 눕혀서 가슴압박 30회를 시작한다.</p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;④ 눕혀서 인공호흡을 2회 시행한다.</p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;⑤ 하임리히법(복부 밀어내기)을 시행하고, 의식이 없어지면 119에 신고한 뒤 심폐소생술로 전환한다.</p>
+<hr>
+<h3>■ 3. 보건간호학 (16편) — Q7~Q9</h3>
+<p>16편의 지역사회 보건사업·건강검진·결핵 관리 중에서 <strong>대상과 주기</strong>를 묻는 세 문제입니다. 보건간호학은 "누가, 몇 살부터, 몇 년마다"가 점수입니다. 나이와 주기를 짝으로 외웠다면 그대로 정답이 됩니다.</p>
+<blockquote><p style="margin:0;">보건간호학은 <strong>"대상 → 주기 → 검사법"</strong> 세 칸으로 정리됩니다. 예를 들어 폐암은 "54~74세 · 30갑년 이상 · 2년마다 · 저선량 CT"처럼 네 개를 한 묶음으로 외워 두면, 어느 하나를 바꿔 놓아도 바로 찾아낼 수 있습니다.</p></blockquote>
+<p style="margin: 20px 0 6px 0;"><strong>Q7. 일차보건의료(PHC)에 대한 설명으로 옳은 것은?</strong></p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;① 병원의 고난도 수술 건수를 늘리는 것을 목표로 한다.</p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;② 1978년 알마아타 선언에서 제시되었고, 모든 사람이 접근할 수 있는 기본적인 보건의료를 뜻한다.</p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;③ 보건소에서만 제공할 수 있고 의원·병원은 포함되지 않는다.</p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;④ 질병 치료만 포함하며 예방 활동은 포함하지 않는다.</p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;⑤ 1986년 오타와 헌장에서 처음 사용된 용어이다.</p>
+<p style="margin: 20px 0 6px 0;"><strong>Q8. 우리나라 국가 암검진에 대한 설명으로 옳지 않은 것은?</strong></p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;① 위암은 40세 이상 남녀 모두 2년마다 위내시경 또는 위장조영검사를 받는다.</p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;② 대장암은 50세 이상에서 1년마다 분변잠혈검사를 받는다.</p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;③ 유방암은 40세 이상 여성에서 2년마다 유방촬영술을 받는다.</p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;④ 자궁경부암은 20세 이상 여성에서 2년마다 받는다.</p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;⑤ 폐암은 50세 이상이면 흡연력과 관계없이 매년 저선량 흉부 CT를 받는다.</p>
+<p style="margin: 20px 0 6px 0;"><strong>Q9. 폐결핵 환자 관리에 대한 설명으로 옳은 것은?</strong></p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;① 결핵은 제3급 감염병이므로 7일 이내에 신고한다.</p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;② 표준 치료 기간은 2주이다.</p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;③ 공기주의 대상이므로 수술용 마스크만 쓰면 충분하다.</p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;④ 제2급 감염병으로 24시간 이내 신고하고, 표준 치료는 6개월이며 복약 확인(DOTS)이 중요하다.</p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;⑤ 잠복결핵 감염자는 전염력이 있어 반드시 격리한다.</p>
+<hr>
+<h3>■ 4. 성인간호학 ③ 호흡기계 (17편) — Q10~Q12</h3>
+<p>17편의 객혈·COPD·산소요법 중 <strong>실무에서 바로 쓰이는 세 문제</strong>입니다. 이 영역은 <strong>"농도"와 "자세"</strong> 로 갈립니다. 산소는 몇 리터인지, 객혈 환자는 어느 쪽을 아래로 눕히는지, 이 두 가지가 시험의 중심입니다.</p>
+<p style="text-align: center; margin: 18px 0;"><img src="https://akswnakswn-byte.github.io/drafts/np19-20261217/cannula.jpg" alt="[사진 2] 비강 캐뉼라(코로 산소를 보내는 관)입니다. 보통 1~6L/min에서 24~44%의 산소 농도가 되고, 4L/min 이상에서는 코 점막 건조를 막기 " style="max-width: 100%; height: auto; border: 0;"></p>
+<p style="font-size: 13px; color: #767676; text-align: center; margin: 6px 0 18px 0;">[사진 2] 비강 캐뉼라(코로 산소를 보내는 관)입니다. 보통 1~6L/min에서 24~44%의 산소 농도가 되고, 4L/min 이상에서는 코 점막 건조를 막기 위해 가습을 합니다. (사진: ICUnurses / Wikimedia Commons, CC BY-SA 4.0)</p>
+<p style="margin: 20px 0 6px 0;"><strong>Q10. 대량 객혈이 있는 환자에 대한 간호보조활동으로 가장 적절한 것은?</strong></p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;① 환자를 앉혀 등을 두드려 가래를 배출시킨다.</p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;② 출혈한 쪽 폐가 위로 오도록 반대쪽으로 눕힌다.</p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;③ 절대안정을 유지하고 출혈한 쪽 폐가 아래로 가도록 눕힌 뒤 즉시 의료진에게 보고한다.</p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;④ 따뜻한 물을 마시게 하여 목을 편안하게 한다.</p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;⑤ 나온 피는 삼키게 하여 체액을 보충한다.</p>
+<p style="margin: 20px 0 6px 0;"><strong>Q11. 만성폐쇄성폐질환(COPD) 환자의 산소요법에 대한 설명으로 옳은 것은?</strong></p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;① 5L/min 이상의 고농도 산소를 투여한다.</p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;② 산소포화도(SpO₂) 목표는 100%이다.</p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;③ 환자가 답답하면 스스로 유량을 올리도록 교육한다.</p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;④ 산소를 투여하는 동안에는 흡연 여부를 확인하지 않아도 된다.</p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;⑤ 1~2L/min의 저농도로 투여하고, SpO₂ 88~92%를 목표로 하며 유량은 임의로 바꾸지 않는다.</p>
+<p style="margin: 20px 0 6px 0;"><strong>Q12. 산소요법 기구와 유량·농도의 연결로 옳지 않은 것은?</strong></p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;① 비강 캐뉼라 — 1~6L/min, 24~44%</p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;② 단순 마스크 — 5~8L/min, 40~60%</p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;③ 벤츄리 마스크 — 24~50%</p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;④ 단순 마스크는 3L/min의 낮은 유량으로도 충분한 농도를 유지할 수 있다.</p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;⑤ 비재호흡 마스크 — 10~15L/min, 60~100%</p>
+<hr>
+<h3>■ 5. 공중보건학 (18편) — Q13~Q15</h3>
+<p>18편의 환경보건·식품위생·산업보건 중 <strong>기준값 세 문제</strong>입니다. 공중보건학은 표만 정확히 외우면 그대로 점수가 되는 과목입니다. 단위(㎍/㎥, ppm, ℃, 시간)까지 함께 보세요. 숫자가 맞아도 단위가 바뀌어 있는 선지가 단골입니다.</p>
+<blockquote><p style="margin:0;">공중보건학의 함정은 <strong>세 가지 형태</strong>로만 나옵니다. ① 24시간 값과 연간 값을 바꿔치기 ② 8시간 값과 1시간 값을 바꿔치기 ③ 냉장과 냉동을 바꿔치기. 이 세 가지를 의심하며 읽으면 대부분 걸러집니다.</p></blockquote>
+<p style="margin: 20px 0 6px 0;"><strong>Q13. 우리나라 대기환경기준으로 옳은 것은?</strong></p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;① 초미세먼지(PM-2.5) 24시간 평균 35㎍/㎥ 이하</p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;② 초미세먼지(PM-2.5) 연간 평균 35㎍/㎥ 이하</p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;③ 미세먼지(PM-10) 24시간 평균 50㎍/㎥ 이하</p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;④ 오존(O₃) 1시간 평균 0.06ppm 이하</p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;⑤ 일산화탄소(CO) 8시간 평균 25ppm 이하</p>
+<p style="margin: 20px 0 6px 0;"><strong>Q14. 폭염 속 야외 작업 중 체온 41℃, 피부가 뜨겁고 건조하며 의식이 흐려진 환자에 대한 대응으로 가장 적절한 것은?</strong></p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;① 열탈진이므로 그늘에서 물만 마시게 하고 지켜본다.</p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;② 해열제를 먼저 먹여 체온이 내려가는지 확인한다.</p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;③ 의식이 없으므로 이온음료를 조금씩 먹인다.</p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;④ 담요를 덮어 체온을 유지시킨다.</p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;⑤ 열사병을 의심해 즉시 119에 신고하고, 시원한 곳으로 옮겨 몸을 적셔 식히며 목·겨드랑이·서혜부에 얼음주머니를 댄다.</p>
+<p style="margin: 20px 0 6px 0;"><strong>Q15. 집단급식소의 보존식 관리 방법으로 옳은 것은?</strong></p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;① 조리한 음식은 상온에서 24시간 보관한다.</p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;② 매회 1인분 분량을 전용 용기에 담아 -18℃ 이하에서 144시간 이상 보관한다.</p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;③ 가장 많이 남은 음식 한 가지만 보관한다.</p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;④ 10℃ 이하의 냉장 보관이면 충분하다.</p>
+<p style="margin: 0 0 3px 0;">&nbsp;&nbsp;&nbsp;⑤ 12시간만 보관하면 된다.</p>
+<p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p>
+<p style="text-align: center; font-weight: bold; margin: 0 0 8px 0;">⬇ 문제를 다 푸신 뒤 아래에서 정답을 확인하세요 ⬇</p>
+<p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p>
+<hr>
+<h3>■ 정답 및 상세 해설</h3>
+<p style="text-align: center; margin: 18px 0;"><img src="https://akswnakswn-byte.github.io/drafts/np19-20261217/fig2.png" alt="[그림 2] 15문항 정답 한눈에 보기. 영역별로 색을 달리했으니, 틀린 문항이 어느 영역에 몰려 있는지도 함께 확인해 보세요." style="max-width: 100%; height: auto; border: 0;"></p>
+<p style="font-size: 13px; color: #767676; text-align: center; margin: 6px 0 18px 0;">[그림 2] 15문항 정답 한눈에 보기. 영역별로 색을 달리했으니, 틀린 문항이 어느 영역에 몰려 있는지도 함께 확인해 보세요.</p>
+<p>15문항을 모두 풀었다면 이제 채점해 보겠습니다. 위 그림으로 먼저 빠르게 채점하고, 틀린 문항의 해설을 찾아 읽는 순서가 가장 효율적입니다. 해설은 <strong>정답인 이유 + 나머지 보기 넷이 왜 틀렸는지</strong> 순서로 적었습니다.</p>
+<h4>A1. 정답 ③ — 성인 심혈관계(14편)</h4>
+<p class="ak">핵심 — 정상 120/80 미만 · 전단계 130~139/80~89 · 1기 140~159/90~99 · 2기 160/100 이상</p>
+<p style="margin: 0 0 4px 0;">&nbsp;&nbsp;&nbsp;① 112/70은 수축기 120 미만, 이완기 80 미만이므로 <strong>정상혈압</strong>입니다.</p>
+<p style="margin: 0 0 4px 0;">&nbsp;&nbsp;&nbsp;② 118/76도 두 수치가 모두 정상 범위이므로 <strong>정상혈압</strong>입니다. 정상과 전단계를 가르는 선은 수축기 120이 아니라 <strong>130</strong>입니다.</p>
+<p style="margin: 0 0 4px 0;">&nbsp;&nbsp;&nbsp;③ 정답입니다. 수축기 <mark>130~139</mark> 또는 이완기 <mark>80~89</mark>이면 <strong>고혈압 전단계</strong>입니다. 이 단계부터 생활요법(소금 5g 이하, 중강도 운동 주 150분, 체중 관리)을 시작합니다.</p>
+<p style="margin: 0 0 4px 0;">&nbsp;&nbsp;&nbsp;④ 148/92는 수축기 140~159, 이완기 90~99로 <strong>고혈압 1기</strong>입니다. 전단계가 아니라 약물 치료를 고려하는 단계입니다.</p>
+<p style="margin: 0 0 4px 0;">&nbsp;&nbsp;&nbsp;⑤ 168/104는 수축기 160 이상, 이완기 100 이상으로 <strong>고혈압 2기</strong>입니다.</p>
+<h4>A2. 정답 ② — 성인 심혈관계(14편)</h4>
+<p class="ak">핵심 — 5분 간격 최대 3정 · 15분 지속 시 119 · 개봉 후 6개월 · 앉거나 누워 복용</p>
+<p style="margin: 0 0 4px 0;">&nbsp;&nbsp;&nbsp;① 협심증 통증에는 <strong>앉거나 누워서</strong> 혀 밑에 넣습니다. 서 있는 자세에서 혈압이 떨어지면 실신할 수 있기 때문입니다.</p>
+<p style="margin: 0 0 4px 0;">&nbsp;&nbsp;&nbsp;② 정답입니다(옳지 않은 설명). 최대는 <mark>3정</mark>입니다. 5정이 아닙니다. 3정을 먹고도 통증이 15분 이상 계속되면 심근경색을 의심해 <strong>119에 신고</strong>합니다.</p>
+<p style="margin: 0 0 4px 0;">&nbsp;&nbsp;&nbsp;③ 개봉한 설하정은 습기와 빛에 약해 <strong>6개월</strong>이 지나면 효과가 떨어지므로 새로 처방받습니다.</p>
+<p style="margin: 0 0 4px 0;">&nbsp;&nbsp;&nbsp;④ 빛을 막는 <strong>갈색병</strong>에 담아 상온 보관하고, <strong>냉장고는 금지</strong>입니다(습기).</p>
+<p style="margin: 0 0 4px 0;">&nbsp;&nbsp;&nbsp;⑤ 15분이 지나도 통증이 지속되면 <strong>심근경색</strong>을 의심해 즉시 119에 신고합니다. 이것이 니트로 복용 지도의 마지막 단계입니다.</p>
+<h4>A3. 정답 ④ — 성인 심혈관계(14편)</h4>
+<p class="ak">핵심 — 매일 같은 시간 체중 · 3일 1.5kg(1주 2kg) 증가 = 체액 저류 신호 · 보고</p>
+<p style="margin: 0 0 4px 0;">&nbsp;&nbsp;&nbsp;① 체중은 <strong>매일 같은 시간(아침 소변 후, 같은 옷)</strong> 에 재야 비교가 됩니다. 붓는 날만 재면 변화가 늦게 드러납니다.</p>
+<p style="margin: 0 0 4px 0;">&nbsp;&nbsp;&nbsp;② 심부전에서는 <strong>수분 제한</strong>이 필요한 경우가 많습니다. 갈증이 난다고 물을 늘리면 부종과 호흡곤란이 악화됩니다.</p>
+<p style="margin: 0 0 4px 0;">&nbsp;&nbsp;&nbsp;③ 다리 부종은 우심부전의 대표 증상입니다. 무시할 일이 아니라 <strong>체중·부종·호흡곤란을 관찰해 보고</strong>할 일입니다.</p>
+<p style="margin: 0 0 4px 0;">&nbsp;&nbsp;&nbsp;④ 정답입니다. 체중은 체액 저류를 가장 먼저 보여 주는 지표입니다. <strong>3일 동안 1.5kg, 1주에 2kg 이상</strong> 늘면 울혈이 진행된 신호로 즉시 보고합니다.</p>
+<p style="margin: 0 0 4px 0;">&nbsp;&nbsp;&nbsp;⑤ 처방약(이뇨제·혈압약 등)은 증상이 좋아져도 <strong>임의로 끊지 않습니다.</strong> 중단하면 증상이 다시 악화됩니다.</p>
+<h4>A4. 정답 ① — 성인 응급·CPR(15편)</h4>
+<p class="ak">핵심 — 안전 확인 → 반응 확인 → 119·AED 요청 → 호흡 10초 확인 → 가슴압박</p>
+<p style="margin: 0 0 4px 0;">&nbsp;&nbsp;&nbsp;① 정답입니다. 심폐소생술의 첫 단계는 <strong>구조자와 환자의 안전 확인</strong>이고, 그다음이 <strong>어깨를 두드리고 큰 소리로 불러 반응을 확인</strong>하는 것입니다.</p>
+<p style="margin: 0 0 4px 0;">&nbsp;&nbsp;&nbsp;② 반응과 호흡을 확인하지 않은 채 압박부터 시작하면, 실신이나 경련으로 쓰러진 환자에게 필요 없는 압박을 하게 됩니다. 순서가 틀렸습니다.</p>
+<p style="margin: 0 0 4px 0;">&nbsp;&nbsp;&nbsp;③ 인공호흡은 가슴압박 다음입니다. 일반인이 시행하는 경우에는 <strong>가슴압박 위주(hands-only)</strong> 로 시행합니다.</p>
+<p style="margin: 0 0 4px 0;">&nbsp;&nbsp;&nbsp;④ 맥박 확인은 <strong>의료인</strong>이 10초 이내로 합니다. 일반인은 맥박을 확인하지 않고 호흡만 봅니다. 1분간 재는 것은 더더욱 아닙니다.</p>
+<p style="margin: 0 0 4px 0;">&nbsp;&nbsp;&nbsp;⑤ 쓰러진 환자를 일으켜 앉히면 뇌 혈류가 더 떨어지고, 물을 먹이면 <strong>흡인</strong>될 수 있습니다.</p>
+<h4>A5. 정답 ③ — 성인 응급·CPR(15편)</h4>
+<p class="ak">핵심 — 깊이 약 5cm · 분당 100~120회 · 30:2 · 중단 10초 이내 · 위치는 가슴뼈 아래 절반</p>
+<p style="margin: 0 0 4px 0;">&nbsp;&nbsp;&nbsp;① 분당 60~80회는 너무 느립니다. <strong>100~120회</strong>여야 뇌로 피가 갑니다.</p>
+<p style="margin: 0 0 4px 0;">&nbsp;&nbsp;&nbsp;② 2~3cm는 너무 얕습니다. <strong>약 5cm</strong> 깊이로 눌러야 심장이 실제로 피를 밀어냅니다.</p>
+<p style="margin: 0 0 4px 0;">&nbsp;&nbsp;&nbsp;③ 정답입니다. <strong>분당 100~120회, 약 5cm, 중단 10초 이내</strong>가 고품질 가슴압박의 세 가지 조건입니다.</p>
+<p style="margin: 0 0 4px 0;">&nbsp;&nbsp;&nbsp;④ 성인은 <strong>30:2</strong>입니다. 15:2는 소아·영아(2인 구조자)에서 쓰는 비율입니다.</p>
+<p style="margin: 0 0 4px 0;">&nbsp;&nbsp;&nbsp;⑤ 압박 위치는 배꼽 위가 아니라 <strong>가슴뼈(흉골) 아래쪽 절반</strong>, 즉 양쪽 젖꼭지를 잇는 선의 중앙입니다.</p>
+<h4>A6. 정답 ⑤ — 성인 응급·CPR(15편)</h4>
+<p class="ak">핵심 — 완전 기도폐쇄 + 의식 있음 = 하임리히법 · 의식 소실 시 119 신고 후 CPR</p>
+<p style="margin: 0 0 4px 0;">&nbsp;&nbsp;&nbsp;① 등을 두드리며 물을 마시게 하면 물이 기도로 들어가 <strong>흡인</strong>을 악화시킵니다. 기도가 막힌 상태에서 음료는 금지입니다.</p>
+<p style="margin: 0 0 4px 0;">&nbsp;&nbsp;&nbsp;② 손가락을 넣어 이물질을 찾는 행위(맹목적 제거)는 오히려 이물질을 더 깊이 밀어 넣을 수 있어 하지 않습니다.</p>
+<p style="margin: 0 0 4px 0;">&nbsp;&nbsp;&nbsp;③ 의식이 있는 완전 기도폐쇄에서 가슴압박은 먼저 할 일이 아닙니다. 쓰러져 의식이 없어졌을 때 심폐소생술로 전환합니다.</p>
+<p style="margin: 0 0 4px 0;">&nbsp;&nbsp;&nbsp;④ 눕혀서 인공호흡을 하면 기도가 막혀 공기가 들어가지 않습니다. 기도폐쇄에서는 먼저 이물질을 밀어내야 합니다.</p>
+<p style="margin: 0 0 4px 0;">&nbsp;&nbsp;&nbsp;⑤ 정답입니다. 의식이 있으면 <strong>하임리히법(복부 밀어내기)</strong> 을 하고, 의식을 잃으면 119 신고 후 <strong>심폐소생술</strong>로 전환합니다. 임산부·비만 환자는 복부 대신 <strong>가슴 압박</strong>으로 합니다.</p>
+<h4>A7. 정답 ② — 보건간호학(16편)</h4>
+<p class="ak">핵심 — 알마아타 선언(1978) · 모든 사람이 접근 가능한 기본 보건의료 · 오타와 헌장(1986)은 건강증진</p>
+<p style="margin: 0 0 4px 0;">&nbsp;&nbsp;&nbsp;① 일차보건의료는 고난도 치료의 확대가 아니라, <strong>일상에서 가장 가까운 기본 의료의 보장</strong>을 목표로 합니다.</p>
+<p style="margin: 0 0 4px 0;">&nbsp;&nbsp;&nbsp;② 정답입니다. 1978년 <strong>알마아타 선언</strong>에서 "모든 사람을 위한 건강(Health for All)"의 수단으로 제시되었습니다.</p>
+<p style="margin: 0 0 4px 0;">&nbsp;&nbsp;&nbsp;③ 일차보건의료는 보건소만이 아니라 <strong>의원·병원·보건진료소 등 1차 접촉 지점 전체</strong>를 포함합니다.</p>
+<p style="margin: 0 0 4px 0;">&nbsp;&nbsp;&nbsp;④ 치료뿐 아니라 <strong>예방·건강증진·보건교육</strong>을 함께 포함하는 것이 일차보건의료의 핵심입니다.</p>
+<p style="margin: 0 0 4px 0;">&nbsp;&nbsp;&nbsp;⑤ 오타와 헌장(1986)은 <strong>건강증진 5대 활동</strong>(건강증진 공공정책, 지원적 환경, 지역사회 활동, 개인 기술, 보건의료 서비스 방향 전환)을 제시한 문서입니다. 일차보건의료의 출발점은 알마아타입니다.</p>
+<h4>A8. 정답 ⑤ — 보건간호학(16편)</h4>
+<p class="ak">핵심 — 폐암 검진은 54~74세 · 흡연력 30갑년 이상 · 2년마다 저선량 CT</p>
+<p style="margin: 0 0 4px 0;">&nbsp;&nbsp;&nbsp;① 위암은 <strong>40세 이상 남녀 모두, 2년마다</strong> 위내시경 또는 위장조영검사입니다. 맞는 설명입니다.</p>
+<p style="margin: 0 0 4px 0;">&nbsp;&nbsp;&nbsp;② 대장암은 <strong>50세 이상, 1년마다</strong> 분변잠혈검사(양성이면 대장내시경)입니다. 맞습니다.</p>
+<p style="margin: 0 0 4px 0;">&nbsp;&nbsp;&nbsp;③ 유방암은 <strong>40세 이상 여성, 2년마다</strong> 유방촬영술입니다. 맞습니다.</p>
+<p style="margin: 0 0 4px 0;">&nbsp;&nbsp;&nbsp;④ 자궁경부암은 <strong>20세 이상 여성, 2년마다</strong> 자궁경부세포검사입니다. 맞습니다.</p>
+<p style="margin: 0 0 4px 0;">&nbsp;&nbsp;&nbsp;⑤ 정답입니다(옳지 않은 설명). 폐암 검진 대상은 <strong>54~74세이면서 흡연력 30갑년 이상</strong>인 고위험군이고, 주기는 매년이 아니라 <strong>2년</strong>입니다. 나이·흡연력·주기 세 가지가 모두 바뀐 선지입니다.</p>
+<h4>A9. 정답 ④ — 보건간호학(16편)</h4>
+<p class="ak">핵심 — 결핵 = 제2급 · 24시간 이내 신고 · 표준치료 6개월 · DOTS · 공기주의</p>
+<p style="margin: 0 0 4px 0;">&nbsp;&nbsp;&nbsp;① 결핵은 제3급이 아니라 <strong>제2급</strong>이며 신고 기한은 7일이 아니라 <strong>24시간</strong>입니다.</p>
+<p style="margin: 0 0 4px 0;">&nbsp;&nbsp;&nbsp;② 표준 치료 기간은 <strong>6개월</strong>(2개월 집중기 + 4개월 유지기)입니다. 2주는 치료 기간이 아니라 <strong>전염력이 크게 떨어지는 시점</strong>입니다.</p>
+<p style="margin: 0 0 4px 0;">&nbsp;&nbsp;&nbsp;③ 결핵균은 5㎛ 이하의 작은 입자로 공기 중을 떠다니므로 <strong>음압격리 + N95 마스크</strong>가 필요합니다. 수술용 마스크로는 부족합니다.</p>
+<p style="margin: 0 0 4px 0;">&nbsp;&nbsp;&nbsp;④ 정답입니다. <strong>제2급 감염병, 24시간 이내 신고, 6개월 표준치료, 복약 확인(DOTS)</strong> 이 결핵 관리의 네 기둥입니다.</p>
+<p style="margin: 0 0 4px 0;">&nbsp;&nbsp;&nbsp;⑤ 잠복결핵 감염자는 <strong>전염력이 없습니다.</strong> 다만 활동성 결핵으로 발병할 수 있어 3~9개월의 예방적 치료를 받습니다. 격리 대상이 아닙니다.</p>
+<h4>A10. 정답 ③ — 성인 호흡기계(17편)</h4>
+<p class="ak">핵심 — 객혈 = 절대안정 · 출혈한 쪽 폐를 아래로 · 금식 · 얼음주머니 · 삼키지 않기</p>
+<p style="margin: 0 0 4px 0;">&nbsp;&nbsp;&nbsp;① 등을 두드리면 기침이 유발되어 출혈이 늘 수 있습니다. 대량 객혈에서는 <strong>자극을 주지 않는 절대안정</strong>이 원칙입니다.</p>
+<p style="margin: 0 0 4px 0;">&nbsp;&nbsp;&nbsp;② 반대쪽으로 눕히면 건강한 폐가 아래로 가서, 피가 <strong>건강한 폐로 흡인</strong>될 위험이 커집니다. 방향이 반대입니다.</p>
+<p style="margin: 0 0 4px 0;">&nbsp;&nbsp;&nbsp;③ 정답입니다. <mark>출혈한 쪽 폐를 아래로</mark> 눕혀 건강한 폐로 피가 넘어가지 않게 하고, 절대안정을 유지한 뒤 즉시 보고합니다.</p>
+<p style="margin: 0 0 4px 0;">&nbsp;&nbsp;&nbsp;④ 따뜻한 물은 기침을 유발하고 출혈을 늘릴 수 있습니다. 객혈 시에는 <strong>금식</strong>이 원칙입니다.</p>
+<p style="margin: 0 0 4px 0;">&nbsp;&nbsp;&nbsp;⑤ 피를 삼키면 구토를 유발하고, 출혈량을 알 수 없게 됩니다. 나온 피는 <strong>삼키지 않고 받아서 양과 색을 관찰</strong>합니다.</p>
+<h4>A11. 정답 ⑤ — 성인 호흡기계(17편)</h4>
+<p class="ak">핵심 — COPD는 1~2L/min 저농도 · SpO₂ 88~92% · 유량은 의료인 처방대로</p>
+<p style="margin: 0 0 4px 0;">&nbsp;&nbsp;&nbsp;① COPD 환자에게 고농도 산소를 주면 <strong>이산화탄소 축적</strong>으로 오히려 호흡이 억제될 수 있습니다. 저농도가 원칙입니다.</p>
+<p style="margin: 0 0 4px 0;">&nbsp;&nbsp;&nbsp;② COPD의 산소 목표는 100%가 아니라 <strong>88~92%</strong> 입니다. 지나친 산소는 위험합니다.</p>
+<p style="margin: 0 0 4px 0;">&nbsp;&nbsp;&nbsp;③ 유량은 <strong>의료인의 처방·지시</strong>에 따르며, 환자가 임의로 올리지 않도록 교육합니다. 조무사도 임의 조절하지 않습니다.</p>
+<p style="margin: 0 0 4px 0;">&nbsp;&nbsp;&nbsp;④ 산소는 불이 붙기 쉬운 환경을 만듭니다. 투여 중에는 <strong>금연 확인</strong>과 화기 엄금이 기본입니다.</p>
+<p style="margin: 0 0 4px 0;">&nbsp;&nbsp;&nbsp;⑤ 정답입니다. <strong>1~2L/min의 저농도, SpO₂ ==88~92%== 목표, 유량 임의 조절 금지</strong>가 COPD 산소요법의 세 원칙입니다.</p>
+<h4>A12. 정답 ④ — 성인 호흡기계(17편)</h4>
+<p class="ak">핵심 — 단순 마스크는 5L/min 미만 금지(이산화탄소 재호흡) · 기구별 유량과 농도를 짝으로</p>
+<p style="margin: 0 0 4px 0;">&nbsp;&nbsp;&nbsp;① 비강 캐뉼라 1~6L/min, 24~44%는 맞습니다. 4L/min 이상에서는 가습을 합니다.</p>
+<p style="margin: 0 0 4px 0;">&nbsp;&nbsp;&nbsp;② 단순 마스크 5~8L/min, 40~60%는 맞습니다.</p>
+<p style="margin: 0 0 4px 0;">&nbsp;&nbsp;&nbsp;③ 벤츄리 마스크는 24~50%로 <strong>농도를 정확히 맞출 수 있는</strong> 기구입니다. 맞습니다.</p>
+<p style="margin: 0 0 4px 0;">&nbsp;&nbsp;&nbsp;④ 정답입니다(옳지 않은 설명). 단순 마스크는 <strong>5L/min 미만으로 쓰면 안 됩니다.</strong> 유량이 낮으면 환자가 내쉰 공기를 다시 들이마시는 <strong>이산화탄소 재호흡</strong>이 생깁니다.</p>
+<p style="margin: 0 0 4px 0;">&nbsp;&nbsp;&nbsp;⑤ 비재호흡 마스크 10~15L/min, 60~100%는 맞습니다. 가장 높은 농도를 주는 기구입니다.</p>
+<h4>A13. 정답 ① — 공중보건학(18편)</h4>
+<p class="ak">핵심 — PM-2.5 24시간 35(연 15) · PM-10 24시간 100(연 50) · 오존 8시간 0.06·1시간 0.1</p>
+<p style="margin: 0 0 4px 0;">&nbsp;&nbsp;&nbsp;① 정답입니다. 초미세먼지(PM-2.5)의 24시간 평균 기준은 <strong>35㎍/㎥ 이하</strong>입니다.</p>
+<p style="margin: 0 0 4px 0;">&nbsp;&nbsp;&nbsp;② 초미세먼지의 <strong>연간</strong> 평균 기준은 35가 아니라 <strong>15㎍/㎥ 이하</strong>입니다. 24시간 값(35)을 연간 자리에 옮겨 놓은 함정입니다.</p>
+<p style="margin: 0 0 4px 0;">&nbsp;&nbsp;&nbsp;③ 미세먼지(PM-10)의 <strong>24시간</strong> 기준은 50이 아니라 <strong>100㎍/㎥ 이하</strong>입니다. 50은 연간 기준입니다.</p>
+<p style="margin: 0 0 4px 0;">&nbsp;&nbsp;&nbsp;④ 오존 0.06ppm은 <strong>8시간</strong> 기준입니다. 1시간 기준은 <strong>0.1ppm</strong>입니다.</p>
+<p style="margin: 0 0 4px 0;">&nbsp;&nbsp;&nbsp;⑤ 일산화탄소 25ppm은 <strong>1시간</strong> 기준입니다. 8시간 기준은 <strong>9ppm</strong>입니다.</p>
+<h4>A14. 정답 ⑤ — 공중보건학(18편)</h4>
+<p class="ak">핵심 — 40℃ 이상 + 중추신경 이상 = 열사병 · 119 신고 + 직접 냉각 · 해열제 무효</p>
+<p style="margin: 0 0 4px 0;">&nbsp;&nbsp;&nbsp;① 체온 41℃에 의식이 흐려지면 열탈진이 아니라 <strong>열사병</strong>입니다. 물만 마시게 하고 지켜보면 위험합니다.</p>
+<p style="margin: 0 0 4px 0;">&nbsp;&nbsp;&nbsp;② 열사병의 열은 염증이 아니라 <strong>체온 조절 중추의 고장</strong> 때문이므로 <strong>해열제가 듣지 않습니다.</strong> 치료는 몸을 직접 식히는 것입니다.</p>
+<p style="margin: 0 0 4px 0;">&nbsp;&nbsp;&nbsp;③ 의식이 없는 환자에게 음료를 먹이면 <strong>기도로 흡인</strong>됩니다. 절대 금지입니다.</p>
+<p style="margin: 0 0 4px 0;">&nbsp;&nbsp;&nbsp;④ 담요를 덮으면 체온이 더 올라갑니다. 해서는 안 되는 처치입니다.</p>
+<p style="margin: 0 0 4px 0;">&nbsp;&nbsp;&nbsp;⑤ 정답입니다. <strong>119 신고 → 시원한 곳 → 옷 풀고 물을 적셔 식히기 → 목·겨드랑이·서혜부 얼음주머니</strong>가 열사병 응급처치의 순서입니다.</p>
+<h4>A15. 정답 ② — 공중보건학(18편)</h4>
+<p class="ak">핵심 — 보존식 = 매회 1인분 · 전용 용기 · -18℃ 이하 · 144시간(6일) 이상</p>
+<p style="margin: 0 0 4px 0;">&nbsp;&nbsp;&nbsp;① 상온 보관은 식중독균이 가장 잘 자라는 4~60℃ 구간에 두는 것입니다. 보존식은 즉시 냉동합니다.</p>
+<p style="margin: 0 0 4px 0;">&nbsp;&nbsp;&nbsp;② 정답입니다. <strong>매회 1인분 분량을 전용 용기에 담아 ==-18℃ 이하 144시간(6일)== 이상</strong> 보관합니다. 식중독 발생 시 원인을 찾는 증거가 됩니다.</p>
+<p style="margin: 0 0 4px 0;">&nbsp;&nbsp;&nbsp;③ 보존식은 <strong>조리한 음식 전체를 매회</strong> 남겨야 합니다. 남은 것 한 가지만으로는 원인을 좁힐 수 없습니다.</p>
+<p style="margin: 0 0 4px 0;">&nbsp;&nbsp;&nbsp;④ 10℃ 이하는 냉장 기준입니다. 보존식은 <strong>냉동(-18℃ 이하)</strong> 입니다.</p>
+<p style="margin: 0 0 4px 0;">&nbsp;&nbsp;&nbsp;⑤ 12시간은 너무 짧습니다. 법 기준은 <strong>144시간</strong>입니다.</p>
+<hr>
+<h3>■ 마무리 — 15문항이 알려 준 세 가지</h3>
+<p>채점 결과를 보고 세 가지만 확인해 보세요. <strong>첫째, 숫자를 틀렸다면 표를 다시 보세요.</strong> 숫자 유형(혈압 단계, 대기환경기준, 보존식 온도)은 표만 정확히 외우면 다시 틀리지 않습니다. <strong>둘째, 순서를 틀렸다면 순서도를 그려 보세요.</strong> 심정지 대응·열사병 처치·객혈 처치는 모두 "먼저 무엇을 하는가"의 문제입니다. <strong>셋째, '옳지 않은 것'을 '옳은 것'으로 읽고 틀렸다면</strong> 그건 실력이 아니라 습관입니다. 시험지에서 문제의 마지막 단어를 손가락으로 짚고 넘어가는 습관 하나로 5점이 오릅니다.</p>
+<p>오늘 틀린 문항 번호를 휴대폰 메모에 적어 두세요. 시험 3일 전에 그 번호만 다시 풀어 보는 것이 가장 빠른 마무리입니다. 그리고 틀린 문항이 몰린 영역의 편으로 돌아가 <strong>표와 인용구만</strong> 다시 읽으면 됩니다. 14편은 혈압 표와 심부전 표, 15편은 표 1~3과 2025 개정점, 16편은 검진 표와 결핵 표, 17편은 산소기구 표와 객혈·토혈 비교, 18편은 기준값 표 여섯 개입니다.</p>
+<p>다음 <strong>20편</strong>은 아직 다루지 않은 <strong>한방간호학·치과간호학</strong>으로 찾아뵙겠습니다. 오늘도 끝까지 풀어 주셔서 감사합니다. 언제나 응원하겠습니다~!</p>
+</article>
+
+<div class="footer">
+  <strong>태그 (본문 아님 · 별도 입력)</strong>
+  <div class="tags">간호조무사, 간호조무사시험, 2027간호조무사, 간호조무사CBT, 간호조무사기출, 간호조무사예상문제, 실전문제풀이, 모의고사, 성인간호학, 심혈관계, 고혈압전단계, 니트로글리세린, 심부전, 심폐소생술, CPR, 가슴압박, AED, 하임리히법, 기도폐쇄, 보건간호학, 일차보건의료, 국가암검진, 폐암검진, 결핵관리, DOTS, 호흡기계, 객혈, COPD, 산소요법, 비강캐뉼라, 공중보건학, 대기환경기준, 초미세먼지, 열사병, 보존식, 식중독예방, 간호공부, 네이버프리미엄콘텐츠</div>
+</div>
+
+<script>
+(function () {
+  var btn = document.getElementById('copyBtn');
+  var state = document.getElementById('copyState');
+  var titleBtn = document.getElementById('titleBtn');
+  var titleInput = document.getElementById('postTitle');
+  var orig = state.textContent;
+  var titleOrig = titleBtn.textContent;
+
+  titleBtn.addEventListener('click', function () {
+    titleInput.focus();
+    titleInput.select();
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+    titleInput.setSelectionRange(0, 0);
+    titleInput.blur();
+    titleBtn.textContent = ok ? '복사됨 ✓' : 'Ctrl+C 로 복사';
+    setTimeout(function () { titleBtn.textContent = titleOrig; }, 2200);
+  });
+
+  btn.addEventListener('click', function () {
+    var el = document.getElementById('article-body');
+    var range = document.createRange();
+    range.selectNodeContents(el);
+    var sel = window.getSelection();
+    sel.removeAllRanges();
+    sel.addRange(range);
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+    sel.removeAllRanges();
+    window.getSelection().removeAllRanges();
+    if (ok) {
+      btn.classList.add('done');
+      btn.textContent = '복사됨 ✓';
+      state.textContent = '스마트에디터에 Ctrl+V 하세요';
+      state.classList.remove('err');
+      setTimeout(function () {
+        btn.classList.remove('done');
+        btn.textContent = '본문 전체 복사';
+        state.textContent = orig;
+      }, 2600);
+    } else {
+      state.textContent = '자동 복사가 막혔습니다. 본문을 Ctrl+C 로 복사하세요';
+      state.classList.add('err');
+    }
+  });
+})();
+</script>
+
+</body>
+</html>
