@@ -41,6 +41,9 @@
   .ak { background: #f2faf5; border: 1px solid #d8ebe0; border-radius: 6px; padding: 9px 13px; font-size: 15px; font-weight: 700; color: #1f5c46; margin: 0 0 10px; }
   .footer { max-width: 760px; margin: 18px auto 0; font-size: 12px; color: #6b756d; user-select: none; -webkit-user-select: none; line-height: 1.8; }
   .footer strong { color: #46524a; }
+  #tagBtn { appearance: none; cursor: pointer; font-family: inherit; border: 1px solid #c8d5cb; border-radius: 7px; background: #fff; color: #2f6b4f; font-size: 12.5px; font-weight: 700; padding: 8px 12px; }
+  #tagBtn:hover { background: #f2f7f3; }
+  #tagState { font-size: 12px; color: #2f6b4f; font-weight: 700; }
   .footer .tags { font-size: 11.5px; color: #7a847c; word-break: keep-all; }
   @media (max-width: 640px) {
     #article-body { padding: 22px 18px 30px; font-size: 15.5px; }
@@ -54,7 +57,7 @@
   <div class="bar">
     <span class="badge">비공개 테스트 · noindex</span>
     <h1>네프콘 19편 — 실전 문제풀이 특집 2탄(14~18편 총복습 15문항) 복붙 테스트</h1>
-    <p><strong>쓰는 법</strong> — 아래 본문만 <code>Ctrl+A</code> → <code>Ctrl+C</code> 하거나, 옆 버튼을 누른 뒤 네이버 스마트에디터 ONE에 <code>Ctrl+V</code> 하세요. 이 안내와 태그는 선택되지 않습니다.</p>
+    <p><strong>쓰는 법</strong> — 아래 본문만 <code>Ctrl+A</code> → <code>Ctrl+C</code> 하거나, 옆 버튼을 누른 뒤 네이버 스마트에디터 ONE에 <code>Ctrl+V</code> 하세요. 이 안내는 선택되지 않습니다. 태그는 본문 아래 `태그 복사` 버튼으로 따로 복사하세요.</p>
     <p><strong>제목 칸</strong> — 제목은 본문에 넣지 않았습니다. 아래 제목을 복사해 제목 칸에 넣으세요.</p>
     <div class="titlerow">
       <input id="postTitle" type="text" readonly value="[간호조무사] 간호조무사 완벽 대비 - 2027년 CBT 대비 실전 문제풀이 특집 2탄 (성인·보건·공중보건 15제)">
@@ -315,13 +318,56 @@
 <hr>
 <h3>■ 마무리 — 15문항이 알려 준 세 가지</h3>
 <p>채점 결과를 보고 세 가지만 확인해 보세요. <strong>첫째, 숫자를 틀렸다면 표를 다시 보세요.</strong> 숫자 유형(혈압 단계, 대기환경기준, 보존식 온도)은 표만 정확히 외우면 다시 틀리지 않습니다. <strong>둘째, 순서를 틀렸다면 순서도를 그려 보세요.</strong> 심정지 대응·열사병 처치·객혈 처치는 모두 "먼저 무엇을 하는가"의 문제입니다. <strong>셋째, '옳지 않은 것'을 '옳은 것'으로 읽고 틀렸다면</strong> 그건 실력이 아니라 습관입니다. 시험지에서 문제의 마지막 단어를 손가락으로 짚고 넘어가는 습관 하나로 5점이 오릅니다.</p>
+<p style="font-size: 13px; color: #767676; font-weight: bold; margin: 16px 0 2px 0;">표 1. 15문항으로 드러난 약점 — 어디로 돌아가 무엇을 다시 볼까</p>
+<table style="border-collapse: collapse; width: 100%; font-size: 14px; margin: 8px 0 20px 0; word-break: keep-all;">
+<colgroup><col style="width: 25.9%"><col style="width: 58.0%"><col style="width: 16.0%"></colgroup>
+<thead><tr>
+<th style="border: 1px solid #bbbbbb; background-color: #f1f5f1; padding: 6px 8px; text-align: center; font-weight: bold; word-break: keep-all;">영역(문항)</th>
+<th style="border: 1px solid #bbbbbb; background-color: #f1f5f1; padding: 6px 8px; text-align: center; font-weight: bold; word-break: keep-all;">이 편에서 함께 볼 표·도식</th>
+<th style="border: 1px solid #bbbbbb; background-color: #f1f5f1; padding: 6px 8px; text-align: center; font-weight: bold; word-break: keep-all;">돌아갈 편</th>
+</tr></thead><tbody>
+<tr>
+<td style="border: 1px solid #bbbbbb; padding: 6px 8px; line-height: 1.6; text-align: left; word-break: keep-all;"><strong>성인 심혈관계 (Q1~Q3)</strong></td>
+<td style="border: 1px solid #bbbbbb; padding: 6px 8px; line-height: 1.6; text-align: left; word-break: keep-all;">혈압 단계 표 · 니트로 복용 지도 · 심부전 자가관리 4항</td>
+<td style="border: 1px solid #bbbbbb; padding: 6px 8px; line-height: 1.6; text-align: center; word-break: keep-all;">14편</td>
+</tr>
+<tr>
+<td style="border: 1px solid #bbbbbb; padding: 6px 8px; line-height: 1.6; text-align: left; word-break: keep-all;"><strong>성인 응급·CPR (Q4~Q6)</strong></td>
+<td style="border: 1px solid #bbbbbb; padding: 6px 8px; line-height: 1.6; text-align: left; word-break: keep-all;">고품질 가슴압박 4조건 · AED 패드 위치 · 기도폐쇄 대응</td>
+<td style="border: 1px solid #bbbbbb; padding: 6px 8px; line-height: 1.6; text-align: center; word-break: keep-all;">15편</td>
+</tr>
+<tr>
+<td style="border: 1px solid #bbbbbb; padding: 6px 8px; line-height: 1.6; text-align: center; word-break: keep-all;"><strong>보건간호학 (Q7~Q9)</strong></td>
+<td style="border: 1px solid #bbbbbb; padding: 6px 8px; line-height: 1.6; text-align: left; word-break: keep-all;">지역보건의료기관 체계 · 암검진 주기 · 결핵 관리 흐름</td>
+<td style="border: 1px solid #bbbbbb; padding: 6px 8px; line-height: 1.6; text-align: center; word-break: keep-all;">16편</td>
+</tr>
+<tr>
+<td style="border: 1px solid #bbbbbb; padding: 6px 8px; line-height: 1.6; text-align: left; word-break: keep-all;"><strong>성인 호흡기계 (Q10~Q12)</strong></td>
+<td style="border: 1px solid #bbbbbb; padding: 6px 8px; line-height: 1.6; text-align: left; word-break: keep-all;">산소기구 유량·농도 표 · 객혈 vs 토혈 비교 · COPD 원리</td>
+<td style="border: 1px solid #bbbbbb; padding: 6px 8px; line-height: 1.6; text-align: center; word-break: keep-all;">17편</td>
+</tr>
+<tr>
+<td style="border: 1px solid #bbbbbb; padding: 6px 8px; line-height: 1.6; text-align: left; word-break: keep-all;"><strong>공중보건학 (Q13~Q15)</strong></td>
+<td style="border: 1px solid #bbbbbb; padding: 6px 8px; line-height: 1.6; text-align: left; word-break: keep-all;">대기환경기준 표 · 온열질환 표 · 식중독 예방 온도</td>
+<td style="border: 1px solid #bbbbbb; padding: 6px 8px; line-height: 1.6; text-align: center; word-break: keep-all;">18편</td>
+</tr>
+<tr>
+<td style="border: 1px solid #bbbbbb; padding: 6px 8px; line-height: 1.6; text-align: center; word-break: keep-all;"><strong>정답·해설(전 문항)</strong></td>
+<td style="border: 1px solid #bbbbbb; padding: 6px 8px; line-height: 1.6; text-align: left; word-break: keep-all;">그림 1 다섯 영역 카드 + 문항별 보기 ①~⑤ 해설</td>
+<td style="border: 1px solid #bbbbbb; padding: 6px 8px; line-height: 1.6; text-align: center; word-break: keep-all;">이 글</td>
+</tr>
+</tbody></table>
 <p>오늘 틀린 문항 번호를 휴대폰 메모에 적어 두세요. 시험 3일 전에 그 번호만 다시 풀어 보는 것이 가장 빠른 마무리입니다. 그리고 틀린 문항이 몰린 영역의 편으로 돌아가 <strong>표와 인용구만</strong> 다시 읽으면 됩니다. 14편은 혈압 표와 심부전 표, 15편은 표 1~3과 2025 개정점, 16편은 검진 표와 결핵 표, 17편은 산소기구 표와 객혈·토혈 비교, 18편은 기준값 표 여섯 개입니다.</p>
 <p>다음 <strong>20편</strong>은 아직 다루지 않은 <strong>한방간호학·치과간호학</strong>으로 찾아뵙겠습니다. 오늘도 끝까지 풀어 주셔서 감사합니다. 언제나 응원하겠습니다~!</p>
 </article>
 
 <div class="footer">
   <strong>태그 (본문 아님 · 별도 입력)</strong>
-  <div class="tags">간호조무사, 간호조무사시험, 2027간호조무사, 간호조무사CBT, 간호조무사기출, 간호조무사예상문제, 실전문제풀이, 모의고사, 성인간호학, 심혈관계, 고혈압전단계, 니트로글리세린, 심부전, 심폐소생술, CPR, 가슴압박, AED, 하임리히법, 기도폐쇄, 보건간호학, 일차보건의료, 국가암검진, 폐암검진, 결핵관리, DOTS, 호흡기계, 객혈, COPD, 산소요법, 비강캐뉼라, 공중보건학, 대기환경기준, 초미세먼지, 열사병, 보존식, 식중독예방, 간호공부, 네이버프리미엄콘텐츠</div>
+  <div class="row" style="margin: 8px 0 6px;">
+    <button id="tagBtn" type="button">태그 복사</button>
+    <span id="tagState"></span>
+  </div>
+  <div class="tags" id="tagText">간호조무사, 간호조무사시험, 2027간호조무사, 간호조무사CBT, 간호조무사기출, 간호조무사예상문제, 실전문제풀이, 모의고사, 성인간호학, 심혈관계, 고혈압전단계, 니트로글리세린, 심부전, 심폐소생술, CPR, 가슴압박, AED, 하임리히법, 기도폐쇄, 보건간호학, 일차보건의료, 국가암검진, 폐암검진, 결핵관리, DOTS, 호흡기계, 객혈, COPD, 산소요법, 비강캐뉼라, 공중보건학, 대기환경기준, 초미세먼지, 열사병, 보존식, 식중독예방, 간호공부, 네이버프리미엄콘텐츠</div>
 </div>
 
 <script>
@@ -332,6 +378,26 @@
   var titleInput = document.getElementById('postTitle');
   var orig = state.textContent;
   var titleOrig = titleBtn.textContent;
+
+  var tagBtn = document.getElementById('tagBtn');
+  var tagState = document.getElementById('tagState');
+  var tagText = document.getElementById('tagText');
+  var tagOrig = tagBtn.textContent;
+
+  tagBtn.addEventListener('click', function () {
+    var range = document.createRange();
+    range.selectNodeContents(tagText);
+    var sel = window.getSelection();
+    sel.removeAllRanges();
+    sel.addRange(range);
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+    sel.removeAllRanges();
+    window.getSelection().removeAllRanges();
+    tagBtn.textContent = ok ? '복사됨 ✓' : 'Ctrl+C 로 복사';
+    tagState.textContent = ok ? '태그 칸에 붙여넣으세요' : '';
+    setTimeout(function () { tagBtn.textContent = tagOrig; tagState.textContent = ''; }, 2400);
+  });
 
   titleBtn.addEventListener('click', function () {
     titleInput.focus();
