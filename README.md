@@ -19,8 +19,9 @@
 | `contact.html` | 문의 채널(네이버 카페 간호나라, 프리미엄콘텐츠, GitHub 이슈)과 오류 신고 요령 |
 | `privacy.html` | 개인정보처리방침(AdSense·쿠키·localStorage) — 하위 사이트 전체에 적용 |
 | `404.html` | 없는 주소로 들어왔을 때 보여줄 페이지 |
-| `robots.txt` | 전체 허용 + sitemap 지정 |
-| `sitemap.xml` | 허브 4개 + 하위 사이트 주요 URL 21개 |
+| `robots.txt` | 전체 허용 + AI 검색/학습 크롤러 12종 명시 허용 + 사이트맵 2개(허브·브랜드 가이드) 지정 |
+| `sitemap.xml` | 허브 4개 + 학습 가이드 6개 + 하위 사이트(nursing-cbt 8·rn-cbt 12) + 브랜드 가이드 4개 = 34개 URL |
+| `llms.txt` | AI 검색·요약 서비스용 사이트 안내(구조, 운영자, 시험 구성, 가이드, 브랜드 정보, 인용 규칙) |
 | `ads.txt` | **게시자 ID 발급 전 주석 상태.** AdSense 승인 후 pub- ID로 교체 필요 |
 | `styles.css` | 공통 스타일 |
 | `.nojekyll` | GitHub Pages에서 Jekyll 처리 생략 |

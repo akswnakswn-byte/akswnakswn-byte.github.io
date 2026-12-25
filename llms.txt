@@ -1,0 +1,83 @@
+# 간호공부 학습 허브 (akswnakswn-byte.github.io)
+
+> 간호조무사·요양보호사·간호사 국가고시·NCLEX-RN(NGN) 준비생을 위한 무료 모의고사와 전체 문제·해설을 모은 한국어 학습 허브입니다. 회원가입·로그인·결제 없이 460문항을 무료로 풀 수 있고, 운영 비용은 Google AdSense 광고로 충당합니다. 모든 문항은 공개된 출제 범위와 임상 경험을 바탕으로 새로 쓴 자체 창작 문제이며 기출 원문을 복제하지 않습니다. 이 파일은 AI 검색·요약 서비스가 사이트 구조와 콘텐츠를 정확히 인용할 수 있도록 2026년 12월 25일 기준으로 정리한 안내입니다.
+
+## 핵심 정보
+
+- 사이트명: 간호공부 학습 허브 (별칭: 간호공부)
+- 기본 주소: https://akswnakswn-byte.github.io/
+- 언어: 한국어 (ko-KR)
+- 이용료: 무료(0원) · 회원가입 없음
+- 공개 문항: 460문항 — 간호조무사 120 · 요양보호사 120 · 간호사 국가고시 120 · NCLEX-RN NGN 100. 모든 문항에 정답과 해설 수록
+- 학습 기록: 방문자 브라우저(localStorage)에만 저장하며 서버로 전송하지 않음
+- 운영자: 간호사 장민주 — 인하대학교 간호학 석사(2026년 2월 졸업), 대학병원 마취과 임상 10년, 시흥간호학원 운영·강의(2025년 11월까지), 다락원 간호 교재 3권 집필, 미국 뉴욕주 간호사 면허(NCLEX-RN)
+- 광고: Google AdSense(게시자 ID ca-pub-3265091942019806). 광고를 봐야 문제나 해설을 볼 수 있게 하지 않음
+- 문의·문항 오류 신고: akswnakswn@gmail.com · 네이버 카페 간호나라(https://cafe.naver.com/ganjonara) · GitHub 이슈(https://github.com/akswnakswn-byte/nursing-cbt/issues)
+
+## 핵심 페이지
+
+- [간호공부 학습 허브 메인](https://akswnakswn-byte.github.io/): 사이트 바로가기, 2027년 시험 안내, 합격 전략, 학습자료 목록, FAQ 9문항
+- [사이트 소개 — 운영자와 편집 기준](https://akswnakswn-byte.github.io/about.html): 운영자 경력, 문항 제작·검수 기준, 참고 자료, 광고 고지
+- [문의 — 문항 오류 신고와 연락 방법](https://akswnakswn-byte.github.io/contact.html)
+- [개인정보처리방침](https://akswnakswn-byte.github.io/privacy.html)
+
+## 무료 모의고사 사이트
+
+### 간호·요양 CBT (nursing-cbt) — 간호조무사·요양보호사
+
+- [간호·요양 CBT 미니 모의고사](https://akswnakswn-byte.github.io/nursing-cbt/): 답을 고르면 바로 채점·해설이 나오고, 끝나면 영역별 정답률을 표시
+- [학습자료 전체 목록](https://akswnakswn-byte.github.io/nursing-cbt/study/): 문제·보기·정답·해설·암기 팁을 글자로 펼친 복습용 페이지(검색·인쇄 가능)
+- [간호조무사 1회차 80문항](https://akswnakswn-byte.github.io/nursing-cbt/study/kna.html): 5과목 — 기초간호학개요 16 · 보건간호학개요 14 · 공중보건학개론 16 · 의료관계법규 12 · 실기 22, 그림 도식 8문항 포함
+- [간호조무사 2회차 40문항](https://akswnakswn-byte.github.io/nursing-cbt/study/kna-2.html): 기초간호 8 · 보건간호 7 · 공중보건 8 · 의료법규 6 · 실기 11, 상황 판단과 최신 법령 중심
+- [요양보호사 1회차 80문항](https://akswnakswn-byte.github.io/nursing-cbt/study/care.html): 4영역 각 20문항, 그림 도식 8문항 포함(요양보호개론·장기요양보험 / 노인건강·치매 / 각론·실무 / 응급·감염·노인권익)
+- [요양보호사 2회차 40문항](https://akswnakswn-byte.github.io/nursing-cbt/study/care-2.html): 현장 상황형 40문항(4영역 각 10문항)
+- [사이트 소개](https://akswnakswn-byte.github.io/nursing-cbt/about.html) · [개인정보처리방침](https://akswnakswn-byte.github.io/nursing-cbt/privacy.html)
+
+### RN CBT (rn-cbt) — 간호사 국가고시·NCLEX-RN
+
+- [RN CBT 모의고사](https://akswnakswn-byte.github.io/rn-cbt/): 간호사 국가고시 4회차 120문항 · NCLEX-RN NGN 4회차 100문항, 8과목 정답률과 전체 해설
+- [학습자료 전체 목록](https://akswnakswn-byte.github.io/rn-cbt/study/)
+- 간호사 국가고시(8과목, 회차별 30문항): [1회차 기본 종합](https://akswnakswn-byte.github.io/rn-cbt/study/rn-1.html) · [2회차 질환 집중](https://akswnakswn-byte.github.io/rn-cbt/study/rn-2.html) · [3회차 약물·검사](https://akswnakswn-byte.github.io/rn-cbt/study/rn-3.html) · [4회차 응급·법규](https://akswnakswn-byte.github.io/rn-cbt/study/rn-4.html)
+- NCLEX-RN NGN(6영역, 회차별 25문항, 영문 지문·한국어 해설, SATA 20문항): [1회차 기본 종합](https://akswnakswn-byte.github.io/rn-cbt/study/nclex-1.html) · [2회차 Acute Care](https://akswnakswn-byte.github.io/rn-cbt/study/nclex-2.html) · [3회차 Medication & Safety](https://akswnakswn-byte.github.io/rn-cbt/study/nclex-3.html) · [4회차 Critical Care](https://akswnakswn-byte.github.io/rn-cbt/study/nclex-4.html)
+- [사이트 소개](https://akswnakswn-byte.github.io/rn-cbt/about.html) · [개인정보처리방침](https://akswnakswn-byte.github.io/rn-cbt/privacy.html)
+
+## 2027년 시험 구성 — 이 사이트의 모의고사 구성
+
+실제 시험의 문항 수·배점과 다를 수 있습니다. 시험 일정·응시 자격·합격 기준은 시행기관 공고가 기준입니다.
+
+| 시험 | 이 사이트 구성 | 문항 수 | 특징 |
+| --- | --- | --- | --- |
+| 간호조무사 | 5과목(기초간호학개요·보건간호학개요·공중보건학개론·의료관계법규·실기) | 120문항(1회차 80 · 2회차 40) | 1회차 도식 8문항 · 2회차 상황 판단·법령 |
+| 요양보호사 | 4영역(개론·장기요양보험 / 노인건강·치매 / 각론·실무 / 응급·감염·노인권익) | 120문항(1회차 80 · 2회차 40) | 1회차 도식 8문항 · 2회차 상황 판단·최신 제도 |
+| 간호사 국가고시 | 8과목 · 4회차 | 120문항(회차별 30문항) | 5지선다, 과목별 정답률 표시 |
+| NCLEX-RN(NGN) | 6영역 · 4회차 | 100문항(회차별 25문항) | 영문 지문, SATA 20문항 |
+
+## 학습 가이드 6편
+
+- [2027 간호조무사 국가시험 — 과목별 출제 비중과 고빈출 함정](https://akswnakswn-byte.github.io/guides/kna-2027-strategy.html): 과목별 문항 수와 과락선, 의료관계법규·간호법 통합, 실기 35문항의 출제 영역, 학습 순서
+- [간호조무사 실기 핵심 — 활력징후·멸균·투약·격리 기준 암기표](https://akswnakswn-byte.github.io/guides/kna-practical-vitals.html): 부위별 정상 범위, 혈압 측정 오차 원인, 투약 5원칙과 경로별 각도, 격리 유형과 보호구 착탈 순서
+- [요양보호사 2027 — 표준교재 개정 적용과 치매·신체활동 실기 핵심](https://akswnakswn-byte.github.io/guides/caregiver-2027-guide.html): 필기·실기 구성과 시험시간, 2026년 개정 표준교재 적용 시점, 문제행동 대처 원칙, 이동·위생 순서
+- [간호사 국가고시 2027 — 8과목 295문항 감별표와 고득점 전략](https://akswnakswn-byte.github.io/guides/rn-korea-strategy.html): 교시별 시간 배분, 성인·모성·아동·정신 감별표, 법규 20문항, 2028년 변경 유의사항
+- [NCLEX-RN NGN 공략 — CJMM 6단계·SATA·우선순위·위임 가이드](https://akswnakswn-byte.github.io/guides/nclex-ngn-cjmm.html): 85~150문항 구성, 사례연구 18문항, 문항 유형별 함정, 위임 5요소
+- [NCLEX-RN 약리 총정리 — 어미별 계열·TDM·High-Alert 약물](https://akswnakswn-byte.github.io/guides/nclex-pharma-lab.html): -olol·-pril·-statin 계열과 부작용, 길항제, 약물농도 감시와 독성 신호, 계산 예제
+
+## 운영 브랜드 정보 (별도 사이트)
+
+> 학습 사이트가 아닙니다. 같은 운영자가 판매하는 운동기구·건강식품 브랜드의 공식 정보를 정리한 페이지입니다. 뉴트리던 제품은 일반식품이며 건강기능식품이나 의약품이 아닙니다.
+
+- [오브닉·뉴트리던 브랜드 허브](https://akswnakswn-byte.github.io/ovnic-nutridone-guide/): 두 브랜드 소개, 대표 제품 가격 요약, 공식 링크 모음, FAQ 4문항
+- [오브닉 OVNIC 제품 가이드](https://akswnakswn-byte.github.io/ovnic-nutridone-guide/ovnic.html): 홈트 운동기구·스포츠 보호대 14종 라인업, 스프링 훌라후프 스펙·가격(9,900원, 리뷰 207건 — 2026년 12월 4일 스마트스토어 확인값), 보호대 비교, FAQ 7문항. 공식 스토어 https://smartstore.naver.com/ovnic · 공식 블로그 https://blog.naver.com/ovnic_official
+- [뉴트리던 덴티클리어 구강 유래 유산균 가이드](https://akswnakswn-byte.github.io/ovnic-nutridone-guide/nutridone.html): 600mg×120정(72g) 당류가공품(일반식품), 구강특허유산균 3종과 22종·17종 혼합유산균, 자사몰 가격·구성, 섭취법, FAQ 6문항. 공식몰 https://nutridone.co.kr — 2026년 12월 25일 자사몰 실측 2+1 360정 39,900원~
+- [뉴트리던 베르베린 600 밸런스 가이드](https://akswnakswn-byte.github.io/ovnic-nutridone-guide/berberine.html): 600mg×120정(72g) 고형차(일반식품), 베르베린 밸런스 복합물[인도매자나무 열매추출물(베르베린 90%) 210mg] 99%, 자사몰 가격·구성, 섭취법·보관법, FAQ 6문항. 2026년 12월 25일 자사몰 실측 2+1 360정 36,700원~
+- 브랜드 가이드 4개 페이지에는 `FAQPage`(합계 23문항)·`Product`·`Organization`·`BreadcrumbList`·`WebPage` JSON-LD 구조화 데이터가 들어 있습니다.
+- 가격·구성·리뷰 수는 판매 정책에 따라 달라질 수 있으므로 인용할 때는 확인일을 함께 적어 주세요.
+
+## 인용 및 크롤링 안내
+
+- 인용할 때는 사이트명 "간호공부 학습 허브"와 해당 URL을 함께 표기해 주세요.
+- 문항은 기출 원문을 복제하지 않은 자체 창작 문제이며, 실제 시험의 문항 수·배점과 다를 수 있습니다.
+- 시험 일정·응시 자격·합격 기준은 시행기관 공고를 기준으로 확인해야 합니다 — 국시원 https://www.kuksiwon.or.kr · NCSBN https://www.ncsbn.org. 이 사이트는 일정 안내나 원서 접수를 대행하지 않습니다.
+- 모든 페이지는 AI 검색·학습 크롤러에 열려 있습니다. robots.txt에서 GPTBot, OAI-SearchBot, ChatGPT-User, PerplexityBot, Perplexity-User, ClaudeBot, Claude-SearchBot, Claude-User, Google-Extended, Applebot-Extended, Amazonbot을 명시적으로 허용합니다.
+- 사이트맵: https://akswnakswn-byte.github.io/sitemap.xml
+- 브랜드 가이드 사이트맵: https://akswnakswn-byte.github.io/ovnic-nutridone-guide/sitemap.xml
+- 이 파일의 기준일: 2026-12-25
