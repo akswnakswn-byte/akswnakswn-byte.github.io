@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>세관신고 해킹 86만명 유출｜여권번호 앞 3자리·내 정보 확인 4단계</title>
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 0 16px 64px;
+    background: #f1f1ee;
+    font-family: "Apple SD Gothic Neo", "Malgun Gothic", "맑은 고딕", -apple-system, sans-serif;
+    color: #2b2724; line-height: 1.8;
+  }
+  .toolbar { max-width: 780px; margin: 0 auto; padding: 14px 0 10px; user-select: none; -webkit-user-select: none; }
+  .toolbar .bar { background: #fff; border: 1px solid #dcd6cd; border-radius: 10px; padding: 13px 15px; box-shadow: 0 1px 3px rgba(0,0,0,.05); }
+  .toolbar .badge { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: .02em; color: #7A5426; background: #FAF3E8; border-radius: 999px; padding: 3px 9px; margin-bottom: 8px; }
+  .toolbar h1 { font-size: 15px; margin: 0 0 6px; line-height: 1.5; color: #1c1c1c; }
+  .toolbar p { margin: 4px 0; font-size: 12.5px; color: #5a544e; line-height: 1.7; }
+  .toolbar code { background: #f5f3ef; border: 1px solid #e4dfd6; border-radius: 4px; padding: 1px 5px; font-size: 11.5px; color: #3b352f; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+  .toolbar .row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 10px; }
+  .titlerow { display: flex; gap: 8px; align-items: center; margin-top: 6px; }
+  #postTitle { flex: 1 1 auto; min-width: 0; font-size: 12.5px; color: #3b352f; background: #faf8f5; border: 1px solid #e4dfd6; border-radius: 7px; padding: 8px 10px; font-family: inherit; }
+  #titleBtn { flex: 0 0 auto; appearance: none; cursor: pointer; font-family: inherit; border: 1px solid #dcd6cd; border-radius: 7px; background: #fff; color: #7A5426; font-size: 12.5px; font-weight: 700; padding: 8px 12px; }
+  #titleBtn:hover { background: #faf8f5; }
+  #copyBtn { appearance: none; border: 0; border-radius: 8px; cursor: pointer; background: #7A5426; color: #fff; font-size: 13.5px; font-weight: 700; padding: 10px 16px; font-family: inherit; }
+  #copyBtn:hover { filter: brightness(0.93); }
+  #copyBtn.done { background: #2c7a4b; }
+  #copyState { font-size: 12.5px; color: #5B3E1C; font-weight: 700; }
+  #copyState.err { color: #b03a2e; }
+
+  #article-body { max-width: 780px; margin: 6px auto 0; background: #fff; padding: 38px 40px 44px; border: 1px solid #e2ddd5; border-radius: 4px; font-size: 16.5px; line-height: 1.85; color: #2b2724; }
+  #article-body p { margin: 0 0 14px; }
+  #article-body strong { font-weight: 700; color: #171717; }
+  #article-body mark { background: #fff0b3; color: #171717; padding: 0 2px; }
+  #article-body img { display: block; margin: 0 auto; max-width: 100%; height: auto; }
+  #article-body a { color: #7A5426; font-weight: 700; text-decoration: underline; text-underline-offset: 2px; word-break: break-all; }
+
+  .lead { margin: 0 0 12px; }
+  .sec { font-size: 19px; line-height: 1.5; font-weight: 700; color: #1b1b1b; margin: 0 0 12px; }
+  .sec span.n { color: #7A5426; }
+  .pt { margin: 0 0 2px; padding-left: 1.05em; text-indent: -1.05em; line-height: 1.72; }
+  .pt.last { margin-bottom: 10px; }
+  .note { margin: 12px 0 6px; color: #4a443e; line-height: 1.75; }
+  .cap { font-size: 13px; color: #8a857e; text-align: center; margin: 10px 0 8px 0; line-height: 1.65; }
+  .pic { text-align: center; margin: 24px 0 0 0; }
+  #article-body blockquote {
+    margin: 0 0 20px; padding: 15px 20px;
+    background: #faf8f5; border-left: 4px solid #D9BC8C;
+    border-radius: 0 6px 6px 0;
+    color: #3d372f; font-size: 16px; line-height: 1.75;
+  }
+  #article-body blockquote strong { color: #171717; }
+  .closing { margin: 0 0 4px; }
+  .credit { font-size: 12px; color: #9a948c; line-height: 1.8; margin-top: 26px; }
+  #article-body hr { border: 0; border-top: 1px solid #ece7e0; margin: 34px 0 30px; }
+  .links li { margin-bottom: 4px; }
+  .ad { font-size: 12.5px; color: #7d766e; line-height: 1.7; margin: 4px 0 10px; }
+
+  .footer { max-width: 780px; margin: 16px auto 0; font-size: 12px; color: #6f6a63; user-select: none; -webkit-user-select: none; line-height: 1.8; }
+  .footer .box { background: #fff; border: 1px dashed #cfc7bb; border-radius: 8px; padding: 12px 14px; margin-bottom: 12px; }
+  .footer strong { color: #4a443e; }
+  .footer .tags { font-size: 11.5px; color: #7d766e; word-break: keep-all; }
+  @media (max-width: 640px) {
+    #article-body { padding: 26px 20px 32px; font-size: 15.5px; }
+    .sec { font-size: 17.5px; }
+    #article-body blockquote { padding: 12px 14px; font-size: 15px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="toolbar">
+  <div class="bar">
+    <span class="badge">비공개 · noindex · 복붙용</span>
+    <h1>3편 · IT·생활안전 — 관세청 세관신고 웹 해킹</h1>
+    <p><strong>쓰는 법</strong> — 버튼을 누른 뒤 네이버 스마트에디터 ONE에서 <code>Ctrl+V</code> 하세요. 안내·태그·메모는 복사되지 않습니다.</p>
+    <div class="titlerow">
+      <input id="postTitle" type="text" readonly value="세관신고 해킹 86만명 유출｜여권번호 앞 3자리·내 정보 확인 4단계">
+      <button id="titleBtn" type="button">제목 복사</button>
+    </div>
+    <div class="row">
+      <button id="copyBtn" type="button">본문 전체 복사</button>
+      <span id="copyState">사진 5장(대표이미지 포함) · 개조식 27줄 · 인용구 6 · 구분선 7 · 공식 링크 4</span>
+    </div>
+  </div>
+</div>
+
+<div id="article-body">
+
+<p class="pic"><img src="https://akswnakswn-byte.github.io/drafts/nb-20261226-3/thumb.jpg" alt="인천국제공항 세관 검색대" style="max-width:100%; height:auto; border:0;"></p>
+<p class="lead">관세청의 '여행자 휴대품 세관신고' 웹이 해킹돼 약 <mark>86만 명</mark>의 개인정보가 유출된 것으로 추정됩니다. 25일 관세청은 지난 22일 AI를 활용한 해킹으로 판단되는 비정상 접근을 확인해 즉시 긴급 차단 조치를 했다고 밝혔습니다.</p>
+<p class="lead">유출이 추정되는 정보는 성명, 생년월일, 여권번호 앞 3자리, 일부 세관신고 내역, 동반 가족 수, 승무원 여부입니다. 여권번호는 전체 9자리 가운데 뒤 6자리가 마스킹 처리돼 있었습니다.</p>
+<hr>
+<h2 class="sec"><span class="n">①</span> 무슨 일 — 22일 해킹 확인, 25일 공개</h2>
+<blockquote>2021년 개설된 웹에 약 5년간 쌓인 여행자 정보 <strong>약 86만 명</strong>이 노출 추정.</blockquote>
+<p>관세청에 따르면 지난 12월 22일 여행자 휴대품 세관신고 웹에서 AI를 활용한 해킹으로 판단되는 비정상적 접근이 확인됐습니다. 관세청은 즉시 긴급 차단 등 보안 조치를 실시하고, 25일 보도자료로 사실을 공개했습니다. 해당 웹은 2021년 개설돼 약 5년간 쌓인 정보가 유출된 것으로 보고 있습니다.</p>
+<p class="pt">• 어떤 서비스 — 해외에서 국내로 입국하는 여행자가 앱 설치나 종이 신고서 없이 스마트폰으로 휴대품을 미리 신고하는 웹</p>
+<p class="pt">• 규모 — 현재까지 약 86만 명 정보가 노출된 것으로 추정. 정확한 규모와 경위는 조사 중입니다</p>
+<p class="pt">• 대응 — 24일 이종욱 관세청장 주재 긴급대책회의를 열고 긴급대응팀을 꾸려 비상근무체계를 가동했습니다</p>
+<p class="pt">• 후속 — 25일 개인정보보호위원회에 신고하고, 국가정보원과 한국인터넷진흥원(KISA)에 합동 시스템 점검을 요청할 방침입니다</p>
+<p class="pt last">• 사과 — 관세청은 "국민 여러분께 심려를 끼쳐 드린 점 사과드리며 재발 방지를 위해 전력을 다하겠다"고 밝혔습니다</p>
+<p class="pic"><img src="https://akswnakswn-byte.github.io/drafts/nb-20261226-3/photo1.jpg" alt="인천국제공항 제1터미널 입국장 모습" style="max-width:100%; height:auto; border:0;"></p>
+<p class="cap">인천국제공항 제1터미널 입국장(자료 사진). 세관신고 웹은 입국 여행자가 휴대품을 미리 신고하는 창구입니다.</p>
+
+<hr>
+<h2 class="sec"><span class="n">②</span> 유출 항목 — 무엇이 빠졌나</h2>
+<blockquote>여권번호 전체가 아니라 <strong>앞 3자리</strong>. 그래도 성명·생년월일과 합치면 위험합니다.</blockquote>
+<p>유출이 의심되는 항목은 성명과 생년월일, 여권번호 앞 3자리, 일부 세관신고 내역, 동반 가족 수, 승무원 여부입니다. 여권번호는 전체 9자리 가운데 뒷부분 6자리가 마스킹 처리돼 유출되지 않은 것으로 파악됐습니다. 관세청은 25일 유출이 의심되는 대상자 전원에게 알림톡으로 안내문 발송을 마쳤습니다.</p>
+<p class="pt">• 성명·생년월일 — 본인 확인 질문에 흔히 쓰이는 기본 정보입니다</p>
+<p class="pt">• 여권번호 앞 3자리 — 전체 9자리 중 앞부분. 뒤 6자리는 가려져 있었습니다</p>
+<p class="pt">• 일부 세관신고 내역 — 언제 출입국했는지, 무엇을 신고했는지 일부</p>
+<p class="pt">• 동반 가족 수, 승무원 여부 — 가족 구성·직업을 짐작할 수 있는 단서</p>
+<p class="pt last">• 왜 위험한가 — 앞 3자리만으로도 성명·생년월일과 조합하면 '본인 확인'을 뚫거나 피싱 문자의 그럴듯한 재료가 됩니다</p>
+<p class="pic"><img src="https://akswnakswn-byte.github.io/drafts/nb-20261226-3/photo2.jpg" alt="관세청 세관신고 웹 해킹 타임라인과 유출 추정 항목" style="max-width:100%; height:auto; border:0;"></p>
+<p class="cap">12월 22일 비정상 접근부터 25일 안내문 발송까지. 자료: 관세청 보도자료·연합뉴스(2026-12-25).</p>
+
+<hr>
+<h2 class="sec"><span class="n">③</span> 같은 달, 공공·클라우드가 연이어 뚫렸습니다</h2>
+<blockquote>11월 NHN클라우드, 12월 네이버클라우드, 25일 관세청.</blockquote>
+<p>이번 사고는 단독 사건이 아닙니다. 최근 한 달 사이 국내 대표 클라우드 사업자들의 침해 사고가 이어지고 있습니다. 25일에는 네이버클라우드도 공공기관용 클라우드 서비스에서 외부 공격을 받아 일부 고객사 관리자 정보가 유출됐다고 밝혔습니다.</p>
+<p class="pt">• 네이버클라우드 — 공공기관용 클라우드의 관리형 쿠버네티스 서비스(NKS)에서 외부 공격자 비정상 접근. 일부 고객사 관리자 계정의 이메일 주소와 전화번호 일부가 유출됐습니다</p>
+<p class="pt">• 조치 — 외부 접근 차단·관리자 인증 수단 파기, 전체 클라우드 고객 대상 임시 인증 키 일괄 비활성화와 재발급 안내</p>
+<p class="pt">• 규모 — 네이버클라우드는 공공기관·금융·의료·교육기관 등 <strong>6만 5,000여 고객사</strong>에 서비스를 제공합니다</p>
+<p class="pt">• NHN클라우드 — 지난달 29일 침해 사고로 기아, SK텔레콤, 숭실대 등 일부 고객사 개인정보가 유출됐습니다</p>
+<p class="pt last">• 공통점 — AI를 활용한 해킹 정황. 민간·공공을 가리지 않고 공급망 전체가 표적이 되고 있습니다</p>
+<p class="pic"><img src="https://akswnakswn-byte.github.io/drafts/nb-20261226-3/photo3.jpg" alt="인천공항 입국장 세관 안내 구역" style="max-width:100%; height:auto; border:0;"></p>
+<p class="cap">인천공항 입국장 세관 안내 구역(자료 사진).</p>
+
+<hr>
+<h2 class="sec"><span class="n">④</span> 내 정보 확인·대응 4단계</h2>
+<blockquote>알림톡이 왔는지 먼저 보고, <strong>같은 비밀번호</strong>부터 바꾸세요.</blockquote>
+<p>유출 항목에 여권번호 전체나 금융정보가 포함되지는 않았지만, 성명·생년월일·여권번호 앞 3자리만으로도 2차 피해 시도가 가능합니다. 지금 할 일은 어렵지 않습니다. 순서대로 맞춰 보세요.</p>
+<p class="pt">• 1단계 알림톡 확인 — 유출이 의심되는 대상자 전원에게 12월 25일 안내문이 발송됐습니다. 카카오톡 알림톡함에서 관세청 이름으로 온 안내문을 확인하세요</p>
+<p class="pt">• 2단계 비밀번호·2단계 인증 점검 — 같은 아이디·비밀번호를 쓰는 사이트가 있으면 즉시 바꾸고, 이메일·금융·공공 사이트는 2단계 인증을 켜 두세요</p>
+<p class="pt">• 3단계 피싱·스미싱 주의 — "세관신고 위반", "개인정보 유출 보상" 같은 문자에 링크가 있으면 누르지 마세요. 성명·생년월일을 먼저 말하는 전화도 의심해야 합니다</p>
+<p class="pt last">• 4단계 공식 창구 문의 — 개인정보 침해신고 상담은 118(한국인터넷진흥원), 관세청 관련 문의는 관세청 고객지원센터 125로 확인하세요</p>
+<p class="pic"><img src="https://akswnakswn-byte.github.io/drafts/nb-20261226-3/photo4.jpg" alt="세관신고 해킹 내 정보 확인·대응 4단계 안내 카드" style="max-width:100%; height:auto; border:0;"></p>
+<p class="cap">내 정보 확인·대응 4단계. 자료: 관세청 보도자료·연합뉴스(2026-12-25).</p>
+
+<hr>
+<h2 class="sec"><span class="n">⑤</span> 헷갈리기 쉬운 것 4가지</h2>
+<blockquote>여권번호 뒤 6자리는 나가지 않았습니다. 하지만 '안전하다'는 뜻은 아닙니다.</blockquote>
+<p>기사 제목만 보고 "여권번호가 전부 털렸다"거나 "이미 끝난 일"이라고 오해하기 쉽습니다. 사실관계를 정확히 해 두면 대응도 훨씬 간단해집니다.</p>
+<p class="pt">• "여권번호 전체 유출"은 사실과 다릅니다 — 유출된 건 앞 3자리이고 뒤 6자리는 가려져 있었습니다</p>
+<p class="pt">• "관세청은 피해 없다"는 말도 조심 — 네이버클라우드 사안에서는 일반 이용자 피해가 없다고 했지만, 이번 세관신고 웹은 여행자 본인 정보가 직접 노출된 사안입니다</p>
+<p class="pt">• 안내문 링크를 맹신하지 않기 — 문자·알림톡의 링크가 아니라 관세청·정부24 공식 누리집에서 확인하세요</p>
+<p class="pt last">• 같은 비밀번호 재사용 금지 — 이번 유출 정보와 기존 비밀번호를 조합한 '크리덴셜 스터핑'을 막는 가장 쉬운 방법입니다</p>
+<hr>
+<h2 class="sec">더 확인할 곳</h2>
+<p class="pt">• 연합뉴스 — <a href="https://www.yna.co.kr/view/AKR20261225038052002" target="_blank" rel="noopener">여행자 세관신고 웹 뚫렸다…86만명 이름·여권번호 유출 추정(종합)</a></p>
+<p class="pt">• 관세청 — <a href="https://www.customs.go.kr" target="_blank" rel="noopener">관세청 공식 누리집 공지·문의</a></p>
+<p class="pt">• 한국인터넷진흥원 — <a href="https://www.kisa.or.kr" target="_blank" rel="noopener">개인정보 침해신고 상담 118</a></p>
+<p class="pt last">• 연합뉴스 — <a href="https://www.yna.co.kr/view/AKR20261225061400017" target="_blank" rel="noopener">네이버클라우드 공공기관용 서비스 해킹…관리자 정보 유출</a></p>
+<hr>
+<p class="closing">알림톡 한 통이 왔다면 먼저 열어 확인하고, 같은 비밀번호를 쓰는 사이트부터 바꾸세요.</p>
+<blockquote>혹시 최근에 해외여행 다녀오신 뒤 세관신고 하셨나요?</blockquote>
+<p class="credit">사진 · 대표이미지 revi(CC BY 2.0 KR), photo1 ノボホショコロトソ(CC BY 4.0), photo3 Choikwangmo25(CC0), photo2·photo4 인포그래픽 / Wikimedia Commons. 수치는 2026년 12월 25일 관세청 보도자료·연합뉴스·네이버클라우드 발표 기준입니다.</p>
+
+</div>
+
+
+<div class="footer">
+  <div class="box">
+    <strong>붙여넣은 뒤 확인할 것</strong><br>
+    ① 인용구 6개 ② 구분선 7개 ③ 링크 4개 ④ 사진 5장 ⑤ 표·FAQ·3줄요약 없음 ⑥ 12/22 비정상 접근 · 86만 명 · 여권번호 앞 3자리 · 12/25 알림톡 안내문 · KISA 118 / 관세청 125
+  </div>
+  <strong>태그 (본문 아님 · 별도 입력)</strong>
+  <div class="tags">#관세청해킹 #세관신고 #여행자휴대품 #개인정보유출 #여권번호 #네이버클라우드 #해킹 #피싱 #스미싱 #개인정보보호 #한국인터넷진흥원 #주부정보</div>
+</div>
+
+<script>
+(function () {
+  var btn = document.getElementById('copyBtn');
+  var state = document.getElementById('copyState');
+  var titleBtn = document.getElementById('titleBtn');
+  var titleInput = document.getElementById('postTitle');
+  var orig = state.textContent;
+  var titleOrig = titleBtn.textContent;
+
+  titleBtn.addEventListener('click', function () {
+    titleInput.focus();
+    titleInput.select();
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+    titleInput.setSelectionRange(0, 0);
+    titleInput.blur();
+    titleBtn.textContent = ok ? '복사됨' : 'Ctrl+C 로 복사';
+    setTimeout(function () { titleBtn.textContent = titleOrig; }, 2200);
+  });
+
+  btn.addEventListener('click', function () {
+    var el = document.getElementById('article-body');
+    var range = document.createRange();
+    range.selectNodeContents(el);
+    var sel = window.getSelection();
+    sel.removeAllRanges();
+    sel.addRange(range);
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+    sel.removeAllRanges();
+    window.getSelection().removeAllRanges();
+    if (ok) {
+      btn.classList.add('done');
+      btn.textContent = '복사됨';
+      state.textContent = '스마트에디터에 Ctrl+V 하세요';
+      state.classList.remove('err');
+      setTimeout(function () {
+        btn.classList.remove('done');
+        btn.textContent = '본문 전체 복사';
+        state.textContent = orig;
+      }, 2600);
+    } else {
+      state.textContent = '자동 복사가 막혔습니다. 본문을 Ctrl+C 로 복사하세요';
+      state.classList.add('err');
+    }
+  });
+})();
+</script>
+
+</body>
+</html>
